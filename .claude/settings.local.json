@@ -2,7 +2,20 @@
   "permissions": {
     "allow": [
       "Bash(ls:*)",
-      "Bash(cat:*)"
+      "Bash(cat:*)",
+      "Bash(sshpass:*)",
+      "Bash(pnpm install:*)",
+      "Bash(source ~/.nvm/nvm.sh)",
+      "Bash(nvm use:*)",
+      "Bash(lsof:*)",
+      "Bash(xargs kill -9)",
+      "Bash(curl:*)",
+      "Bash(pnpm nuxt:*)",
+      "Bash(pnpm run build:*)",
+      "Bash(echo:*)",
+      "Bash(pnpm create:*)",
+      "Bash(pkill:*)",
+      "Bash(pnpm add:*)"
     ]
   }
 }

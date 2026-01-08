@@ -1,57 +1,31 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: '2024-12-14',
+  modules: ['@nuxt/ui', '@nuxtjs/i18n'],
 
-  future: {
-    compatibilityVersion: 4,
-  },
-
-  modules: [
-    '@nuxt/ui',
-    '@nuxt/fonts',
-    '@nuxt/image',
-  ],
+  css: ['~/assets/css/main.css'],
 
   devtools: { enabled: true },
 
-  // SSR for SEO
-  ssr: true,
-
-  // Generate static site
-  nitro: {
-    preset: 'static',
+  colorMode: {
+    preference: 'light',
+    fallback: 'light',
+    storageKey: 'nuxt-color-mode'
   },
 
-  // App config
-  app: {
-    head: {
-      htmlAttrs: {
-        lang: 'en',
-      },
-      charset: 'utf-8',
-      viewport: 'width=device-width, initial-scale=1',
-    },
-  },
-
-  // Fonts
-  fonts: {
-    families: [
-      { name: 'Inter', provider: 'google' },
+  i18n: {
+    locales: [
+      { code: 'en', name: 'English', file: 'en.json' },
+      { code: 'tr', name: 'Türkçe', file: 'tr.json' }
     ],
+    defaultLocale: 'en',
+    langDir: 'locales',
+    strategy: 'no_prefix',
+    detectBrowserLanguage: {
+      useCookie: true,
+      cookieKey: 'i18n_redirected',
+      fallbackLocale: 'en'
+    }
   },
 
-  // Image optimization
-  image: {
-    quality: 80,
-    format: ['webp'],
-  },
-
-  // CSS
-  css: ['~/assets/css/main.css'],
-
-  // TypeScript
-  typescript: {
-    strict: true,
-    typeCheck: false, // Disabled due to @nuxt/ui library type issues
-  },
+  compatibilityDate: '2025-01-09'
 })

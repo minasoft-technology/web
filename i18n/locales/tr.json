@@ -1,0 +1,221 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "products": "Ürünler",
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "contactUs": "İletişim"
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır.",
+    "certifications": "ISO 27001 & SPICE Sertifikalı"
+  },
+  "home": {
+    "hero": {
+      "title": "Kurumsal Yazılım Çözümleri",
+      "subtitle": "Özel yazılım geliştirme, kurumsal çözümler ve özelleştirilmiş sağlık teknolojileri. ISO 27001 & SPICE sertifikalı.",
+      "exploreProducts": "Çözümlerimizi Keşfedin",
+      "contactUs": "İletişim"
+    },
+    "stats": {
+      "products": "Ürün",
+      "certified": "Sertifikalı",
+      "support": "Destek"
+    },
+    "capabilities": {
+      "badge": "Ne Yapıyoruz",
+      "title": "Yeteneklerimiz",
+      "subtitle": "İhtiyaçlarınıza özel uçtan uca yazılım çözümleri",
+      "custom": {
+        "title": "Özel Geliştirme",
+        "description": "İş gereksinimlerinize özel tasarlanmış çözümler."
+      },
+      "enterprise": {
+        "title": "Kurumsal Çözümler",
+        "description": "Karmaşık ihtiyaçları olan büyük organizasyonlar için ölçeklenebilir, güvenli sistemler."
+      },
+      "healthcare": {
+        "title": "Sağlık Teknolojisi",
+        "description": "Özelleştirilmiş tıbbi görüntüleme, PACS, DICOM ve HL7 entegrasyon çözümleri."
+      },
+      "consulting": {
+        "title": "Teknoloji Danışmanlığı",
+        "description": "Mimari, güvenlik ve teknoloji stratejisi konularında uzman rehberlik."
+      }
+    },
+    "products": {
+      "badge": "Ürünlerimiz",
+      "title": "Kanıtlanmış Çözümler",
+      "subtitle": "Uzmanlık ve sertifikalı kalite ile üretilmiş ürünler",
+      "learnMore": "Daha fazla bilgi"
+    },
+    "cta": {
+      "title": "Birlikte harika şeyler inşa edelim",
+      "subtitle": "Projenizi tartışmaya hazır mısınız? Bizimle iletişime geçin.",
+      "button": "İletişim"
+    },
+    "certifications": {
+      "badge": "Sertifikalar",
+      "title": "Sertifikalı Mükemmellik",
+      "subtitle": "Kalite ve güvenliğe olan bağlılığımız uluslararası sertifikalarla desteklenmektedir",
+      "iso": {
+        "title": "ISO 27001",
+        "subtitle": "Bilgi Güvenliği",
+        "description": "En yüksek veri koruma standartlarını sağlayan Bilgi Güvenliği Yönetim Sistemi sertifikası."
+      },
+      "spice": {
+        "title": "SPICE (ISO/IEC 15504)",
+        "subtitle": "Süreç Mükemmelliği",
+        "description": "Yazılım süreç iyileştirme ve yetenek belirleme için uluslararası standart."
+      }
+    }
+  },
+  "products": {
+    "title": "Ürünlerimiz",
+    "subtitle": "Uzmanlık ve sertifikalı kalite ile üretilmiş çözümler",
+    "cta": {
+      "title": "Özel Bir Çözüme mi İhtiyacınız Var?",
+      "subtitle": "İş ihtiyaçlarınıza özel yazılımlar da geliştiriyoruz",
+      "button": "İletişim"
+    },
+    "zenpacs": {
+      "badge": "Sağlık",
+      "title": "ZenPACS",
+      "subtitle": "Kapsamlı Tıbbi Görüntüleme Platformu",
+      "description": "Kapsamlı DICOM/HL7 entegrasyonu, teleradyoloji iş akışı ve çok kiracılı hastane yönetimi ile kurumsal tıbbi görüntüleme platformu.",
+      "learnMore": "Daha fazla bilgi"
+    },
+    "yerimitut": {
+      "badge": "Rezervasyon Platformu",
+      "title": "Yerimi Tut",
+      "subtitle": "Keşif Odaklı Rezervasyon Platformu",
+      "description": "Kapınıza yeni müşteriler getiren akıllı rezervasyon sistemi. Genel zamanlama uygulamalarından farklı olarak, Yerimi Tut bir vitrin + keşif platformudur.",
+      "learnMore": "Daha fazla bilgi"
+    }
+  },
+  "about": {
+    "title": "Minasoft Technology Hakkında",
+    "subtitle": "Minasoft Technology, yüksek kaliteli ve yenilikçi çözümler sunmaya kararlı bir yazılım geliştirme şirketidir.",
+    "mission": {
+      "badge": "Amacımız",
+      "title": "Misyonumuz",
+      "description": "İşletmeleri verimlilik ve büyümeyi artıran güvenilir, ölçeklenebilir yazılım çözümleriyle güçlendirmek."
+    },
+    "values": {
+      "badge": "Bizi Yönlendiren",
+      "title": "Değerlerimiz",
+      "quality": {
+        "title": "Kalite",
+        "description": "Üretime hazır, kapsamlı test edilmiş çözümler"
+      },
+      "security": {
+        "title": "Güvenlik",
+        "description": "ISO 27001 sertifikalı uygulamalar"
+      },
+      "innovation": {
+        "title": "İnovasyon",
+        "description": "Modern teknolojiler ve en iyi uygulamalar"
+      },
+      "partnership": {
+        "title": "Ortaklık",
+        "description": "Güven üzerine kurulu uzun vadeli ilişkiler"
+      }
+    }
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Aklınızda bir proje mi var? Sizden haber almak isteriz.",
+    "getInTouch": "İletişime Geçin",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "location": "Konum",
+    "slogan": "Hedeflerinize Ulaşmanın Akıllı Yolu",
+    "sloganSubtitle": "Yazılım geliştirme ihtiyaçlarınızda size yardımcı olmak için buradayız.",
+    "form": {
+      "title": "Bize mesaj gönderin",
+      "name": "Adınız",
+      "namePlaceholder": "Ahmet Yılmaz",
+      "email": "E-posta",
+      "emailPlaceholder": "ahmet{'@'}ornek.com",
+      "subject": "Konu",
+      "subjectPlaceholder": "Size nasıl yardımcı olabiliriz?",
+      "message": "Mesaj",
+      "messagePlaceholder": "Projeniz hakkında bilgi verin...",
+      "submit": "Mesaj Gönder"
+    }
+  },
+  "zenpacs": {
+    "subtitle": "Kapsamlı Tıbbi Görüntüleme Platformu",
+    "description": "Radyoloji departmanınızı dönüştürmek için yapay zeka destekli görüntü analizi, DICOM/PACS entegrasyonu ve güvenli bulut altyapısı.",
+    "requestDemo": "Demo Talep Et",
+    "contactSales": "Satış ile İletişim",
+    "getQuote": "Teklif Al",
+    "stats": {
+      "hospitals": "Aktif Hastane",
+      "reports": "Aylık Rapor",
+      "users": "Kullanıcı",
+      "uptime": "Çalışma Süresi"
+    },
+    "features": {
+      "title": "Temel Özellikler",
+      "subtitle": "Radyoloji iş akışlarını optimize etmek için modern teknolojiler ve yenilikçi yaklaşımlar",
+      "ai": {
+        "title": "Yapay Zeka Destekli Analiz",
+        "description": "CT ve MRI görüntülerinde otomatik inme tespiti, kanama analizi ve ASPECT skorlaması için gelişmiş derin öğrenme modelleri."
+      },
+      "pacs": {
+        "title": "PACS Entegrasyonu",
+        "description": "CloudNativePG destekli, yüksek performanslı ve ölçeklenebilir DICOM arşivleme ve iletişim sistemi."
+      },
+      "hl7": {
+        "title": "HL7/FHIR Entegrasyonu",
+        "description": "Hastane bilgi sistemleri ile sorunsuz entegrasyon. Otomatik istek alma ve rapor teslimi."
+      }
+    },
+    "complete": {
+      "badge": "Kapsamlı Çözüm",
+      "title": "Tam Özellik Seti",
+      "subtitle": "Radyoloji departmanınızın tüm ihtiyaçları için entegre çözümler"
+    },
+    "technology": {
+      "badge": "Teknoloji",
+      "title": "Modern Teknoloji Yığını"
+    },
+    "cta": {
+      "title": "Radyoloji İş Akışlarınızı Dönüştürmeye Hazır mısınız?",
+      "subtitle": "ZenPACS ile verimliliği artırın ve hasta bakım kalitesini yükseltin"
+    }
+  },
+  "yerimitut": {
+    "subtitle": "Keşif Odaklı Rezervasyon Platformu",
+    "description": "Kapınıza yeni müşteriler getiren akıllı rezervasyon sistemi. İşletmelerin büyümesine yardımcı olan bir vitrin + keşif platformu.",
+    "startTrial": "Ücretsiz Deneyin",
+    "learnMore": "Daha Fazla Bilgi",
+    "contactSales": "Satış ile İletişim",
+    "features": {
+      "title": "Neden Yerimi Tut?",
+      "subtitle": "Sadece bir rezervasyon aracından fazlası - işletmeniz için bir büyüme platformu",
+      "discovery": {
+        "title": "Keşif Platformu",
+        "description": "Genel zamanlama uygulamalarından farklı olarak, Yerimi Tut kapınıza yeni müşteriler getiren bir vitrin + keşif platformudur."
+      },
+      "booking": {
+        "title": "Akıllı Rezervasyon",
+        "description": "Gerçek zamanlı müsaitlik, otomatik çakışma tespiti ve kolay yeniden zamanlama ile akıllı randevu planlama."
+      },
+      "sms": {
+        "title": "SMS Hatırlatıcılar",
+        "description": "Otomatik SMS hatırlatıcılar gelmeyenleri azaltır ve müşterilerinizi randevuları hakkında bilgilendirir."
+      }
+    },
+    "industries": {
+      "badge": "Sektörler",
+      "title": "Hizmet İşletmeleri İçin Mükemmel",
+      "subtitle": "Yerimi Tut, randevu tabanlı her işletme için harika çalışır"
+    },
+    "cta": {
+      "title": "İşletmenizi Büyütmeye Hazır mısınız?",
+      "subtitle": "Yeni müşteriler çekmek için Yerimi Tut kullanan binlerce işletmeye katılın"
+    }
+  }
+}
