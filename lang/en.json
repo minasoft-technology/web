@@ -1,0 +1,301 @@
+{
+  "nav": {
+    "home": "Home",
+    "solutions": "Solutions",
+    "products": "Products",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "title": "Innovative Software Solutions",
+      "subtitle": "Custom software development, enterprise solutions, and specialized healthcare technology. ISO 27001 & SPICE certified.",
+      "cta": "Explore Our Solutions"
+    },
+    "about": {
+      "title": "About Minasoft Technology",
+      "description": "We are a software technology company delivering innovative solutions across industries. From enterprise applications to specialized healthcare systems, we build reliable, scalable software that drives business success."
+    },
+    "certifications": {
+      "title": "Certified Excellence",
+      "description": "Our commitment to quality and security is backed by international certifications",
+      "iso27001": {
+        "name": "ISO 27001",
+        "description": "Information Security Management System certification ensuring the highest standards of data protection and security practices."
+      },
+      "spice": {
+        "name": "SPICE (ISO/IEC 15504)",
+        "description": "International standard for software process improvement and capability determination, ensuring quality products and reduced project risks."
+      }
+    },
+    "capabilities": {
+      "title": "Our Capabilities",
+      "subtitle": "End-to-end software solutions tailored to your needs",
+      "custom": {
+        "name": "Custom Software Development",
+        "description": "Tailored solutions designed to meet your unique business requirements and workflows."
+      },
+      "enterprise": {
+        "name": "Enterprise Solutions",
+        "description": "Scalable, secure systems for large organizations with complex integration needs."
+      },
+      "healthcare": {
+        "name": "Healthcare Technology",
+        "description": "Specialized medical imaging, PACS, DICOM, and HL7 integration solutions."
+      },
+      "consulting": {
+        "name": "Technical Consulting",
+        "description": "Expert guidance on architecture, security, and technology strategy."
+      }
+    },
+    "solutions": {
+      "title": "Our Solutions",
+      "viewAll": "View All Solutions"
+    }
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Proven solutions built with expertise and certified quality",
+    "viewDetails": "View Full Details",
+    "categories": {
+      "healthcare": "Healthcare",
+      "booking": "Booking Platform"
+    },
+    "zenpacs": {
+      "name": "ZenPACS",
+      "tagline": "Complete Medical Imaging Platform",
+      "description": "Enterprise-grade medical imaging platform with comprehensive DICOM/HL7 integration, teleradiology workflow, and multi-tenant hospital management.",
+      "longDescription": "ZenPACS is our flagship healthcare solution - a complete medical imaging ecosystem designed for hospitals, imaging centers, and teleradiology networks. Built with modern architecture and proven in production environments.",
+      "components": {
+        "title": "Platform Components",
+        "edgeserver": {
+          "name": "EdgeServer",
+          "tagline": "High-Performance DICOM Edge Server",
+          "description": "Production-ready DICOM edge server with CouchDB storage, zero data loss architecture, and cloud upload capabilities. Handles 82+ files/second with automatic compression (JPEG-LS, JPEG 2000)."
+        },
+        "viewer": {
+          "name": "ZenViewer",
+          "tagline": "Professional DICOM Viewer",
+          "description": "Cross-platform native DICOM viewer with MPR/MIP rendering, 3D volume visualization, and advanced measurement tools. Supports all major compression formats."
+        },
+        "gohappy": {
+          "name": "GoHappy",
+          "tagline": "HL7 v2.x Integration Library",
+          "description": "Comprehensive HL7 v2.x toolkit with complete message parsing, MLLP networking, and batch processing. Zero external dependencies, thread-safe APIs."
+        },
+        "api": {
+          "name": "GordionHub API",
+          "tagline": "Backend Services",
+          "description": "Go-based backend with 200+ REST endpoints, JWT authentication, RBAC, real-time WebSocket updates, and NATS JetStream messaging."
+        },
+        "web": {
+          "name": "GordionWeb",
+          "tagline": "Web Application",
+          "description": "Modern Nuxt 3 frontend for patient management, rich-text reporting with TipTap editor, real-time updates, and PWA offline support."
+        }
+      },
+      "features": {
+        "title": "Key Features",
+        "list": [
+          "DICOM Study Management & Routing",
+          "HL7 Order Integration (ORM/ORU)",
+          "Patient Case Management",
+          "Medical Reporting Workflow",
+          "Multi-tenant Hospital Management",
+          "Real-time Statistics & Analytics",
+          "Secure Messaging & Communication",
+          "Background Job Processing",
+          "Cloud & On-premise Deployment"
+        ]
+      }
+    },
+    "yerimitut": {
+      "name": "Yerimi Tut",
+      "tagline": "Discovery-First Booking Platform",
+      "description": "Smart booking system that brings new customers to your door. Unlike generic scheduling apps, Yerimi Tut is a showroom + discovery platform.",
+      "longDescription": "Yerimi Tut (\"Reserve My Spot\") is a discovery-first booking platform designed for service businesses. More than just a scheduling app, it's a digital showroom that helps new customers find you through location-based search and SEO-optimized profiles.",
+      "hero": {
+        "title": "Full Chair, Quiet Phone",
+        "subtitle": "Discovery-first booking platform that brings new customers to your door"
+      },
+      "value": {
+        "title": "Why Yerimi Tut?",
+        "discovery": "Customers find YOU (not just book existing clients)",
+        "profiles": "Individual staff profiles (not just shop listings)",
+        "location": "Location-based discovery with maps",
+        "seo": "SEO-optimized public showroom pages"
+      },
+      "features": {
+        "title": "For Business Owners",
+        "showroom": {
+          "name": "Digital Showroom",
+          "description": "Public profile page, photo gallery, services with prices"
+        },
+        "staff": {
+          "name": "Staff Profiles",
+          "description": "Individual barber/stylist pages with portfolios"
+        },
+        "scheduling": {
+          "name": "Smart Scheduling",
+          "description": "Weekly availability, breaks, holidays, day-off toggle"
+        },
+        "booking": {
+          "name": "Booking Management",
+          "description": "Today view, 7-day calendar, new booking notifications"
+        },
+        "sms": {
+          "name": "SMS Reminders",
+          "description": "Automated 24h and 2h before appointment"
+        },
+        "whatsapp": {
+          "name": "WhatsApp Notifications",
+          "description": "Instant booking alerts to your phone"
+        },
+        "qr": {
+          "name": "QR Code System",
+          "description": "Printable QR for in-shop booking"
+        },
+        "analytics": {
+          "name": "Analytics (Pro)",
+          "description": "Bookings, no-show rate, peak hours, staff performance"
+        }
+      },
+      "customers": {
+        "title": "For Customers",
+        "list": [
+          "Location-based shop discovery",
+          "Filter by district, service, \"open now\"",
+          "See individual barber portfolios",
+          "Book in seconds, SMS confirmation",
+          "Add to calendar automatically",
+          "No passwords - phone-based login"
+        ]
+      },
+      "industries": {
+        "title": "Industries Served",
+        "barbershops": "Barbershops",
+        "salons": "Hair Salons",
+        "beauty": "Beauty & Wellness - Spas, nail salons, massage",
+        "healthcare": "Healthcare - Clinics, dental, physiotherapy"
+      },
+      "pricing": {
+        "title": "Simple, Transparent Pricing",
+        "free": {
+          "name": "Free",
+          "price": "₺0/month",
+          "features": [
+            "Showroom page",
+            "2 staff members",
+            "30 bookings/month",
+            "SMS included"
+          ]
+        },
+        "pro": {
+          "name": "Pro",
+          "price": "₺299/month",
+          "features": [
+            "Everything in Free",
+            "Unlimited staff",
+            "Unlimited bookings",
+            "Priority listing",
+            "Analytics dashboard",
+            "Staff performance reports"
+          ]
+        }
+      },
+      "cta": {
+        "start": "Start Now",
+        "demo": "Request Demo"
+      },
+      "apps": {
+        "ios": "Download on App Store",
+        "android": "Get it on Google Play",
+        "web": "Use Web App"
+      }
+    }
+  },
+  "about": {
+    "title": "About Minasoft Technology",
+    "intro": "Minasoft Technology is a software development company committed to delivering high-quality, innovative solutions. We combine technical excellence with industry expertise to create software that makes a difference.",
+    "mission": {
+      "title": "Our Mission",
+      "description": "To empower businesses with reliable, scalable software solutions that drive efficiency and growth. We believe in building long-term partnerships and delivering measurable value."
+    },
+    "values": {
+      "title": "Our Values",
+      "quality": "Quality",
+      "qualityDesc": "Production-ready, thoroughly tested solutions with zero compromise on reliability",
+      "security": "Security",
+      "securityDesc": "ISO 27001 certified practices ensuring data protection at every level",
+      "innovation": "Innovation",
+      "innovationDesc": "Continuous adoption of modern technologies and best practices",
+      "partnership": "Partnership",
+      "partnershipDesc": "Long-term relationships built on trust, transparency, and shared success"
+    },
+    "certifications": {
+      "title": "Certifications & Standards",
+      "iso27001": {
+        "name": "ISO 27001 Certified",
+        "description": "Our Information Security Management System is certified to ISO 27001 standards, demonstrating our commitment to protecting sensitive data and maintaining robust security practices across all operations."
+      },
+      "spice": {
+        "name": "SPICE Certified",
+        "description": "Our software development processes are assessed and certified under SPICE (ISO/IEC 15504), ensuring mature, repeatable, and continuously improving development practices."
+      }
+    },
+    "expertise": {
+      "title": "Areas of Expertise",
+      "healthcare": {
+        "name": "Healthcare & Medical Imaging",
+        "description": "Deep expertise in DICOM, HL7, PACS systems, and teleradiology workflows. Production-proven solutions serving healthcare providers."
+      },
+      "enterprise": {
+        "name": "Enterprise Software",
+        "description": "Scalable backend systems, microservices architecture, real-time messaging, and complex integrations."
+      },
+      "security": {
+        "name": "Security & Compliance",
+        "description": "Security-first development practices, compliance implementations, and audit-ready systems."
+      }
+    },
+    "technology": {
+      "title": "Technology Stack",
+      "backend": "Backend: Go, PostgreSQL, NATS, Redis",
+      "frontend": "Frontend: Nuxt 3, Vue.js, Flutter",
+      "storage": "Storage: MinIO, CouchDB, S3",
+      "infrastructure": "Infrastructure: Docker, Kubernetes, Linux"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "heroTitle": "Contact",
+    "heroTitleHighlight": "Us",
+    "description": "Ready to discuss your project? Get in touch with us to learn how we can help.",
+    "cta": "Let's build something great together",
+    "slogan": "The Smart Way to Reach Your Goals",
+    "address": "Address",
+    "phone": "Contact",
+    "email": "Email",
+    "location": "Location",
+    "locationValue": "Turkey",
+    "form": {
+      "name": "Your Name",
+      "phone": "Phone Number",
+      "email": "E-mail",
+      "subject": "Subject",
+      "message": "Your Message",
+      "submit": "Send",
+      "sending": "Sending...",
+      "success": "Thank you! Your message has been sent successfully. We'll get back to you soon."
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 Minasoft Technology. All rights reserved.",
+    "tagline": "ISO 27001 & SPICE Certified Software Company",
+    "products": "Products",
+    "company": "Company",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

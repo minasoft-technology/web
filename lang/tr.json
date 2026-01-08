@@ -1,0 +1,301 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "solutions": "Çözümler",
+    "products": "Ürünler",
+    "about": "Hakkımızda",
+    "contact": "İletişim"
+  },
+  "home": {
+    "hero": {
+      "title": "Yenilikçi Yazılım Çözümleri",
+      "subtitle": "Özel yazılım geliştirme, kurumsal çözümler ve uzmanlaşmış sağlık teknolojileri. ISO 27001 & SPICE sertifikalı.",
+      "cta": "Çözümlerimizi Keşfedin"
+    },
+    "about": {
+      "title": "Minasoft Technology Hakkında",
+      "description": "Sektörler arası yenilikçi çözümler sunan bir yazılım teknolojileri şirketiyiz. Kurumsal uygulamalardan özel sağlık sistemlerine kadar, iş başarısını destekleyen güvenilir ve ölçeklenebilir yazılımlar geliştiriyoruz."
+    },
+    "certifications": {
+      "title": "Sertifikalı Mükemmellik",
+      "description": "Kalite ve güvenlik taahhüdümüz uluslararası sertifikalarla desteklenmektedir",
+      "iso27001": {
+        "name": "ISO 27001",
+        "description": "En yüksek veri koruma ve güvenlik uygulamaları standartlarını garanti eden Bilgi Güvenliği Yönetim Sistemi sertifikası."
+      },
+      "spice": {
+        "name": "SPICE (ISO/IEC 15504)",
+        "description": "Kaliteli ürünler ve azaltılmış proje riskleri sağlayan yazılım süreç iyileştirme ve yetenek belirleme için uluslararası standart."
+      }
+    },
+    "capabilities": {
+      "title": "Yeteneklerimiz",
+      "subtitle": "İhtiyaçlarınıza özel uçtan uca yazılım çözümleri",
+      "custom": {
+        "name": "Özel Yazılım Geliştirme",
+        "description": "Benzersiz iş gereksinimlerinize ve iş akışlarınıza göre tasarlanmış çözümler."
+      },
+      "enterprise": {
+        "name": "Kurumsal Çözümler",
+        "description": "Karmaşık entegrasyon ihtiyaçları olan büyük organizasyonlar için ölçeklenebilir, güvenli sistemler."
+      },
+      "healthcare": {
+        "name": "Sağlık Teknolojileri",
+        "description": "Uzmanlaşmış medikal görüntüleme, PACS, DICOM ve HL7 entegrasyon çözümleri."
+      },
+      "consulting": {
+        "name": "Teknik Danışmanlık",
+        "description": "Mimari, güvenlik ve teknoloji stratejisi konularında uzman rehberlik."
+      }
+    },
+    "solutions": {
+      "title": "Çözümlerimiz",
+      "viewAll": "Tüm Çözümleri Görüntüle"
+    }
+  },
+  "products": {
+    "title": "Ürünlerimiz",
+    "subtitle": "Uzmanlık ve sertifikalı kalite ile oluşturulmuş kanıtlanmış çözümler",
+    "viewDetails": "Detayları Görüntüle",
+    "categories": {
+      "healthcare": "Sağlık Teknolojisi",
+      "booking": "Randevu Platformu"
+    },
+    "zenpacs": {
+      "name": "ZenPACS",
+      "tagline": "Tam Medikal Görüntüleme Platformu",
+      "description": "Kapsamlı DICOM/HL7 entegrasyonu, teleradyoloji iş akışı ve çok kiracılı hastane yönetimi ile kurumsal düzeyde medikal görüntüleme platformu.",
+      "longDescription": "ZenPACS, amiral gemimiz sağlık çözümüdür - hastaneler, görüntüleme merkezleri ve teleradyoloji ağları için tasarlanmış eksiksiz bir medikal görüntüleme ekosistemi. Modern mimari ile inşa edilmiş ve üretim ortamlarında kanıtlanmıştır.",
+      "components": {
+        "title": "Platform Bileşenleri",
+        "edgeserver": {
+          "name": "EdgeServer",
+          "tagline": "Yüksek Performanslı DICOM Edge Sunucu",
+          "description": "CouchDB depolama, sıfır veri kaybı mimarisi ve bulut yükleme özellikleriyle üretime hazır DICOM edge sunucu. Otomatik sıkıştırma ile saniyede 82+ dosya işler (JPEG-LS, JPEG 2000)."
+        },
+        "viewer": {
+          "name": "ZenViewer",
+          "tagline": "Profesyonel DICOM Görüntüleyici",
+          "description": "MPR/MIP render, 3D volüm görselleştirme ve gelişmiş ölçüm araçlarıyla çapraz platform yerel DICOM görüntüleyici. Tüm ana sıkıştırma formatlarını destekler."
+        },
+        "gohappy": {
+          "name": "GoHappy",
+          "tagline": "HL7 v2.x Entegrasyon Kütüphanesi",
+          "description": "Tam mesaj ayrıştırma, MLLP ağ iletişimi ve toplu işleme ile kapsamlı HL7 v2.x araç seti. Sıfır dış bağımlılık, thread-safe API'ler."
+        },
+        "api": {
+          "name": "GordionHub API",
+          "tagline": "Backend Servisleri",
+          "description": "200+ REST endpoint, JWT kimlik doğrulama, RBAC, gerçek zamanlı WebSocket güncellemeleri ve NATS JetStream mesajlaşma ile Go tabanlı backend."
+        },
+        "web": {
+          "name": "GordionWeb",
+          "tagline": "Web Uygulaması",
+          "description": "Hasta yönetimi, TipTap editör ile zengin metin raporlama, gerçek zamanlı güncellemeler ve PWA çevrimdışı desteği için modern Nuxt 3 frontend."
+        }
+      },
+      "features": {
+        "title": "Temel Özellikler",
+        "list": [
+          "DICOM Çalışma Yönetimi & Yönlendirme",
+          "HL7 Sipariş Entegrasyonu (ORM/ORU)",
+          "Hasta Vaka Yönetimi",
+          "Medikal Raporlama İş Akışı",
+          "Çok Kiracılı Hastane Yönetimi",
+          "Gerçek Zamanlı İstatistikler & Analizler",
+          "Güvenli Mesajlaşma & İletişim",
+          "Arka Plan İş Süreçleri",
+          "Bulut & Yerinde Dağıtım"
+        ]
+      }
+    },
+    "yerimitut": {
+      "name": "Yerimi Tut",
+      "tagline": "Keşif Odaklı Randevu Platformu",
+      "description": "Yeni müşterileri kapınıza getiren akıllı randevu sistemi. Genel zamanlama uygulamalarının aksine, Yerimi Tut bir vitrin + keşif platformudur.",
+      "longDescription": "Yerimi Tut, hizmet işletmeleri için tasarlanmış keşif odaklı bir randevu platformudur. Sadece bir zamanlama uygulaması değil, konum tabanlı arama ve SEO optimize edilmiş profiller aracılığıyla yeni müşterilerin sizi bulmasına yardımcı olan dijital bir vitrindir.",
+      "hero": {
+        "title": "Dolu Koltuk, Boş Telefon",
+        "subtitle": "Yeni müşterileri kapınıza getiren keşif odaklı randevu platformu"
+      },
+      "value": {
+        "title": "Neden Yerimi Tut?",
+        "discovery": "Müşteriler SİZİ bulur (sadece mevcut müşteriler randevu almaz)",
+        "profiles": "Bireysel personel profilleri (sadece dükkan listeleri değil)",
+        "location": "Haritalarla konum tabanlı keşif",
+        "seo": "SEO optimize edilmiş herkese açık vitrin sayfaları"
+      },
+      "features": {
+        "title": "İşletme Sahipleri İçin",
+        "showroom": {
+          "name": "Dijital Vitrin",
+          "description": "Herkese açık profil sayfası, fotoğraf galerisi, fiyatlı hizmetler"
+        },
+        "staff": {
+          "name": "Personel Profilleri",
+          "description": "Portfolyolu bireysel berber/stilist sayfaları"
+        },
+        "scheduling": {
+          "name": "Akıllı Zamanlama",
+          "description": "Haftalık müsaitlik, molalar, tatiller, izin günü seçeneği"
+        },
+        "booking": {
+          "name": "Randevu Yönetimi",
+          "description": "Bugün görünümü, 7 günlük takvim, yeni randevu bildirimleri"
+        },
+        "sms": {
+          "name": "SMS Hatırlatıcılar",
+          "description": "Randevudan 24 saat ve 2 saat önce otomatik bildirim"
+        },
+        "whatsapp": {
+          "name": "WhatsApp Bildirimleri",
+          "description": "Telefonunuza anında randevu uyarıları"
+        },
+        "qr": {
+          "name": "QR Kod Sistemi",
+          "description": "Dükkan içi randevu için yazdırılabilir QR"
+        },
+        "analytics": {
+          "name": "Analizler (Pro)",
+          "description": "Randevular, gelmeme oranı, yoğun saatler, personel performansı"
+        }
+      },
+      "customers": {
+        "title": "Müşteriler İçin",
+        "list": [
+          "Konum tabanlı dükkan keşfi",
+          "İlçe, hizmet, \"şu an açık\" filtresi",
+          "Bireysel berber portfolyolarını görün",
+          "Saniyeler içinde randevu, SMS onayı",
+          "Otomatik takvime ekleme",
+          "Şifre yok - telefon tabanlı giriş"
+        ]
+      },
+      "industries": {
+        "title": "Hizmet Verilen Sektörler",
+        "barbershops": "Berber Dükkanları",
+        "salons": "Kuaförler",
+        "beauty": "Güzellik & Wellness - Spa, tırnak salonu, masaj",
+        "healthcare": "Sağlık - Klinikler, diş, fizyoterapi"
+      },
+      "pricing": {
+        "title": "Basit, Şeffaf Fiyatlandırma",
+        "free": {
+          "name": "Ücretsiz",
+          "price": "₺0/ay",
+          "features": [
+            "Vitrin sayfası",
+            "2 personel",
+            "Aylık 30 randevu",
+            "SMS dahil"
+          ]
+        },
+        "pro": {
+          "name": "Pro",
+          "price": "₺299/ay",
+          "features": [
+            "Ücretsiz'deki her şey",
+            "Sınırsız personel",
+            "Sınırsız randevu",
+            "Öncelikli listeleme",
+            "Analiz paneli",
+            "Personel performans raporları"
+          ]
+        }
+      },
+      "cta": {
+        "start": "Hemen Başla",
+        "demo": "Demo Talep Et"
+      },
+      "apps": {
+        "ios": "App Store'dan İndir",
+        "android": "Google Play'den Alın",
+        "web": "Web Uygulamasını Kullan"
+      }
+    }
+  },
+  "about": {
+    "title": "Minasoft Technology Hakkında",
+    "intro": "Minasoft Technology, yüksek kaliteli, yenilikçi çözümler sunmaya kararlı bir yazılım geliştirme şirketidir. Teknik mükemmelliği sektör uzmanlığıyla birleştirerek fark yaratan yazılımlar oluşturuyoruz.",
+    "mission": {
+      "title": "Misyonumuz",
+      "description": "İşletmeleri verimlilik ve büyümeyi destekleyen güvenilir, ölçeklenebilir yazılım çözümleriyle güçlendirmek. Uzun vadeli ortaklıklar kurmaya ve ölçülebilir değer sunmaya inanıyoruz."
+    },
+    "values": {
+      "title": "Değerlerimiz",
+      "quality": "Kalite",
+      "qualityDesc": "Güvenilirlikten ödün vermeyen, üretime hazır, kapsamlı test edilmiş çözümler",
+      "security": "Güvenlik",
+      "securityDesc": "Her seviyede veri korumasını garanti eden ISO 27001 sertifikalı uygulamalar",
+      "innovation": "İnovasyon",
+      "innovationDesc": "Modern teknolojilerin ve en iyi uygulamaların sürekli benimsenmesi",
+      "partnership": "Ortaklık",
+      "partnershipDesc": "Güven, şeffaflık ve ortak başarı üzerine kurulu uzun vadeli ilişkiler"
+    },
+    "certifications": {
+      "title": "Sertifikalar & Standartlar",
+      "iso27001": {
+        "name": "ISO 27001 Sertifikalı",
+        "description": "Bilgi Güvenliği Yönetim Sistemimiz ISO 27001 standartlarına göre sertifikalıdır ve hassas verileri koruma ile tüm operasyonlarda sağlam güvenlik uygulamalarını sürdürme taahhüdümüzü göstermektedir."
+      },
+      "spice": {
+        "name": "SPICE Sertifikalı",
+        "description": "Yazılım geliştirme süreçlerimiz SPICE (ISO/IEC 15504) kapsamında değerlendirilmiş ve sertifikalanmıştır; olgun, tekrarlanabilir ve sürekli gelişen geliştirme uygulamalarını garanti etmektedir."
+      }
+    },
+    "expertise": {
+      "title": "Uzmanlık Alanları",
+      "healthcare": {
+        "name": "Sağlık & Medikal Görüntüleme",
+        "description": "DICOM, HL7, PACS sistemleri ve teleradyoloji iş akışlarında derin uzmanlık. Sağlık hizmeti sağlayıcılarına hizmet veren üretimde kanıtlanmış çözümler."
+      },
+      "enterprise": {
+        "name": "Kurumsal Yazılım",
+        "description": "Ölçeklenebilir backend sistemleri, mikroservis mimarisi, gerçek zamanlı mesajlaşma ve karmaşık entegrasyonlar."
+      },
+      "security": {
+        "name": "Güvenlik & Uyumluluk",
+        "description": "Güvenlik odaklı geliştirme uygulamaları, uyumluluk implementasyonları ve denetime hazır sistemler."
+      }
+    },
+    "technology": {
+      "title": "Teknoloji Yığını",
+      "backend": "Backend: Go, PostgreSQL, NATS, Redis",
+      "frontend": "Frontend: Nuxt 3, Vue.js, Flutter",
+      "storage": "Depolama: MinIO, CouchDB, S3",
+      "infrastructure": "Altyapı: Docker, Kubernetes, Linux"
+    }
+  },
+  "contact": {
+    "title": "İletişim",
+    "heroTitle": "Bize",
+    "heroTitleHighlight": "Ulaşın",
+    "description": "Projenizi tartışmaya hazır mısınız? Size nasıl yardımcı olabileceğimizi öğrenmek için bizimle iletişime geçin.",
+    "cta": "Birlikte harika bir şey inşa edelim",
+    "slogan": "Hedeflerinize Ulaşmanın Akıllı Yolu",
+    "address": "Adres",
+    "phone": "İletişim",
+    "email": "E-posta",
+    "location": "Konum",
+    "locationValue": "Türkiye",
+    "form": {
+      "name": "Adınız ve Soyadınız",
+      "phone": "Telefon Numaranız",
+      "email": "E-posta",
+      "subject": "Konu",
+      "message": "Mesajınız",
+      "submit": "Gönder",
+      "sending": "Gönderiliyor...",
+      "success": "Teşekkürler! Mesajınız başarıyla gönderildi. En kısa sürede size dönüş yapacağız."
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 Minasoft Technology. Tüm hakları saklıdır.",
+    "tagline": "ISO 27001 & SPICE Sertifikalı Yazılım Şirketi",
+    "products": "Ürünler",
+    "company": "Şirket",
+    "legal": "Yasal",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Hizmet Şartları"
+  }
+}
