@@ -10,7 +10,15 @@
     "rights": "All rights reserved.",
     "certifications": "ISO 27001 & SPICE Certified"
   },
+  "common": {
+    "learnMore": "Learn more",
+    "contactUs": "Contact Us",
+    "requestDemo": "Request Demo",
+    "getQuote": "Get Quote",
+    "startTrial": "Start Free Trial"
+  },
   "home": {
+    "pageTitle": "Innovative Software Solutions",
     "hero": {
       "title": "Enterprise Software Solutions",
       "subtitle": "Custom software development, enterprise solutions, and specialized healthcare technology. ISO 27001 & SPICE certified.",
@@ -19,8 +27,18 @@
     },
     "stats": {
       "products": "Products",
+      "productsValue": "2+",
       "certified": "Certified",
-      "support": "Support"
+      "certifiedValue": "ISO",
+      "spice": "Certified",
+      "spiceValue": "SPICE",
+      "support": "Support",
+      "supportValue": "24/7"
+    },
+    "badges": {
+      "iso": "ISO 27001",
+      "spice": "SPICE",
+      "enterprise": "Enterprise Grade"
     },
     "capabilities": {
       "badge": "What We Do",
@@ -45,9 +63,31 @@
     },
     "products": {
       "badge": "Our Products",
-      "title": "Proven Solutions",
+      "title": "Featured Solutions",
       "subtitle": "Products built with expertise and certified quality",
-      "learnMore": "Learn more"
+      "learnMore": "Learn more",
+      "zenpacs": {
+        "badge": "Healthcare",
+        "title": "ZenPACS",
+        "subtitle": "Complete Medical Imaging Platform",
+        "description": "Enterprise-grade medical imaging platform with comprehensive DICOM/HL7 integration, teleradiology workflow, and multi-tenant hospital management.",
+        "tags": {
+          "dicom": "DICOM",
+          "hl7": "HL7",
+          "teleradiology": "Teleradiology"
+        }
+      },
+      "yerimitut": {
+        "badge": "Booking Platform",
+        "title": "Yerimi Tut",
+        "subtitle": "Discovery-First Booking Platform",
+        "description": "Smart booking system that brings new customers to your door. Unlike generic scheduling apps, Yerimi Tut is a showroom + discovery platform.",
+        "tags": {
+          "discovery": "Discovery",
+          "sms": "SMS Reminders",
+          "analytics": "Analytics"
+        }
+      }
     },
     "cta": {
       "title": "Let's build something great together",
@@ -71,6 +111,7 @@
     }
   },
   "products": {
+    "pageTitle": "Products",
     "title": "Our Products",
     "subtitle": "Proven solutions built with expertise and certified quality",
     "cta": {
@@ -83,17 +124,30 @@
       "title": "ZenPACS",
       "subtitle": "Complete Medical Imaging Platform",
       "description": "Enterprise-grade medical imaging platform with comprehensive DICOM/HL7 integration, teleradiology workflow, and multi-tenant hospital management.",
-      "learnMore": "Learn more"
+      "learnMore": "Learn more",
+      "tags": {
+        "dicom": "DICOM",
+        "hl7": "HL7",
+        "teleradiology": "Teleradiology",
+        "multitenant": "Multi-tenant"
+      }
     },
     "yerimitut": {
       "badge": "Booking Platform",
       "title": "Yerimi Tut",
       "subtitle": "Discovery-First Booking Platform",
       "description": "Smart booking system that brings new customers to your door. Unlike generic scheduling apps, Yerimi Tut is a showroom + discovery platform.",
-      "learnMore": "Learn more"
+      "learnMore": "Learn more",
+      "tags": {
+        "discovery": "Discovery",
+        "sms": "SMS Reminders",
+        "analytics": "Analytics",
+        "mobileApps": "Mobile Apps"
+      }
     }
   },
   "about": {
+    "pageTitle": "About Us",
     "title": "About Minasoft Technology",
     "subtitle": "Minasoft Technology is a software development company committed to delivering high-quality, innovative solutions.",
     "mission": {
@@ -123,6 +177,7 @@
     }
   },
   "contact": {
+    "pageTitle": "Contact Us",
     "title": "Contact Us",
     "subtitle": "Have a project in mind? We'd love to hear from you.",
     "getInTouch": "Get in Touch",
@@ -141,20 +196,27 @@
       "subjectPlaceholder": "How can we help?",
       "message": "Message",
       "messagePlaceholder": "Tell us about your project...",
-      "submit": "Send Message"
+      "submit": "Send Message",
+      "success": "Thank you! Your message has been sent."
     }
   },
   "zenpacs": {
+    "pageTitle": "ZenPACS - Medical Imaging Platform",
+    "title": "ZenPACS",
     "subtitle": "Complete Medical Imaging Platform",
     "description": "AI-powered image analysis, DICOM/PACS integration and secure cloud infrastructure to transform your radiology department.",
     "requestDemo": "Request Demo",
-    "contactSales": "Contact Sales",
+    "visitWebsite": "www.zenpacs.com.tr",
     "getQuote": "Get Quote",
     "stats": {
       "hospitals": "Active Hospitals",
+      "hospitalsValue": "50+",
       "reports": "Monthly Reports",
+      "reportsValue": "100K+",
       "users": "Users",
-      "uptime": "Uptime"
+      "usersValue": "200+",
+      "uptime": "Uptime",
+      "uptimeValue": "99.9%"
     },
     "features": {
       "title": "Key Features",
@@ -172,6 +234,70 @@
         "description": "Seamless integration with hospital information systems. Automatic order reception and report delivery."
       }
     },
+    "imaging": {
+      "category": "Imaging & Archiving",
+      "storage": {
+        "title": "DICOM Storage",
+        "description": "Unlimited DICOM image storage and fast access"
+      },
+      "viewer": {
+        "title": "Desktop Viewer",
+        "description": "Fully integrated DICOM viewer with order-anamnesis display and audio recording"
+      },
+      "minio": {
+        "title": "MinIO Object Storage",
+        "description": "S3 compatible, scalable image storage infrastructure"
+      },
+      "grouping": {
+        "title": "Patient-Based Grouping",
+        "description": "Patient-based grouping and consolidation of studies"
+      }
+    },
+    "reporting": {
+      "category": "Reporting & Workflow",
+      "voice": {
+        "title": "Voice Recording",
+        "description": "Integrated voice recording and transcription for radiology reports"
+      },
+      "templates": {
+        "title": "Template Management",
+        "description": "Customizable report templates and auto-fill"
+      },
+      "workflow": {
+        "title": "Smart Workflow",
+        "description": "Prioritization, automatic assignment and status tracking"
+      }
+    },
+    "management": {
+      "category": "Management & Analytics",
+      "schedule": {
+        "title": "Schedule Management",
+        "description": "Radiologist and reporter shift planning and notifications"
+      },
+      "financial": {
+        "title": "Financial Management",
+        "description": "Fee calculation, billing and payment tracking"
+      },
+      "analytics": {
+        "title": "Advanced Analytics",
+        "description": "Performance metrics, statistics and reports"
+      }
+    },
+    "security": {
+      "category": "Security & Compliance",
+      "encryption": {
+        "title": "End-to-End Encryption",
+        "description": "Secure data transmission with TLS/SSL"
+      },
+      "authorization": {
+        "title": "Role-Based Authorization",
+        "description": "Detailed user and permission management"
+      },
+      "compliance": {
+        "title": "KVKK/HIPAA Compliant",
+        "description": "Compliance with international data security standards"
+      }
+    },
     "complete": {
       "badge": "Comprehensive Solution",
       "title": "Complete Feature Set",
@@ -179,18 +305,29 @@
     },
     "technology": {
       "badge": "Technology",
-      "title": "Built with Modern Stack"
+      "title": "Built with Modern Stack",
+      "go": "Go",
+      "flutter": "Flutter",
+      "vue": "Vue.js",
+      "postgresql": "PostgreSQL",
+      "couchdb": "CouchDB",
+      "docker": "Docker",
+      "kubernetes": "Kubernetes"
     },
     "cta": {
       "title": "Ready to Transform Your Radiology Workflows?",
-      "subtitle": "Increase efficiency and elevate patient care quality with ZenPACS"
+      "subtitle": "Increase efficiency and elevate patient care quality with ZenPACS",
+      "requestDemo": "Request Demo",
+      "getQuote": "Get Quote"
     }
   },
   "yerimitut": {
+    "pageTitle": "Yerimi Tut - Discovery-First Booking Platform",
+    "title": "Yerimi Tut",
     "subtitle": "Discovery-First Booking Platform",
     "description": "Smart booking system that brings new customers to your door. A showroom + discovery platform that helps businesses grow.",
     "startTrial": "Start Free Trial",
-    "learnMore": "Learn More",
+    "visitWebsite": "www.yerimitut.com.tr",
     "contactSales": "Contact Sales",
     "features": {
       "title": "Why Yerimi Tut?",
@@ -211,11 +348,87 @@
     "industries": {
       "badge": "Industries",
       "title": "Perfect for Service Businesses",
-      "subtitle": "Yerimi Tut works great for any appointment-based business"
+      "subtitle": "Yerimi Tut works great for any appointment-based business",
+      "hairSalons": "Hair Salons",
+      "barberShops": "Barber Shops",
+      "beautyCenters": "Beauty Centers",
+      "spas": "Spas & Wellness",
+      "clinics": "Clinics",
+      "fitness": "Fitness Studios",
+      "petGroomers": "Pet Groomers",
+      "autoServices": "Auto Services"
+    },
+    "business": {
+      "category": "For Businesses",
+      "profile": {
+        "title": "Business Profile",
+        "description": "Showcase your services, photos, and reviews to attract new customers"
+      },
+      "calendar": {
+        "title": "Appointment Management",
+        "description": "Easy-to-use calendar with drag-and-drop scheduling"
+      },
+      "database": {
+        "title": "Customer Database",
+        "description": "Keep track of customer preferences and booking history"
+      },
+      "analytics": {
+        "title": "Analytics Dashboard",
+        "description": "Insights on bookings, revenue, and customer behavior"
+      }
+    },
+    "customer": {
+      "category": "For Customers",
+      "discover": {
+        "title": "Discover Services",
+        "description": "Find and explore local businesses in your area"
+      },
+      "booking247": {
+        "title": "24/7 Booking",
+        "description": "Book appointments anytime, anywhere from any device"
+      },
+      "reminders": {
+        "title": "Smart Reminders",
+        "description": "Never miss an appointment with automated notifications"
+      },
+      "reviews": {
+        "title": "Reviews & Ratings",
+        "description": "Share your experience and help others find great services"
+      }
+    },
+    "platform": {
+      "category": "Platform Features",
+      "mobile": {
+        "title": "Mobile Apps",
+        "description": "Native iOS and Android apps for on-the-go management"
+      },
+      "language": {
+        "title": "Multi-Language",
+        "description": "Support for Turkish and English languages"
+      },
+      "payment": {
+        "title": "Payment Integration",
+        "description": "Accept online payments and deposits"
+      },
+      "security": {
+        "title": "Secure & Reliable",
+        "description": "Enterprise-grade security and 99.9% uptime"
+      }
+    },
+    "allFeatures": {
+      "badge": "Features",
+      "title": "Everything You Need",
+      "subtitle": "Comprehensive tools for businesses and customers"
     },
     "cta": {
       "title": "Ready to Grow Your Business?",
-      "subtitle": "Join thousands of businesses using Yerimi Tut to attract new customers"
+      "subtitle": "Join thousands of businesses using Yerimi Tut to attract new customers",
+      "startTrial": "Start Free Trial",
+      "contactSales": "Contact Sales"
     }
+  },
+  "layout": {
+    "companyName": "Minasoft Technology",
+    "metaDescription": "ISO 27001 & SPICE certified software company"
   }
 }

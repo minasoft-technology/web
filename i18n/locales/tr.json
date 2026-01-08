@@ -10,7 +10,15 @@
     "rights": "Tüm hakları saklıdır.",
     "certifications": "ISO 27001 & SPICE Sertifikalı"
   },
+  "common": {
+    "learnMore": "Daha fazla bilgi",
+    "contactUs": "İletişim",
+    "requestDemo": "Demo Talep Et",
+    "getQuote": "Teklif Al",
+    "startTrial": "Ücretsiz Deneyin"
+  },
   "home": {
+    "pageTitle": "Yenilikçi Yazılım Çözümleri",
     "hero": {
       "title": "Kurumsal Yazılım Çözümleri",
       "subtitle": "Özel yazılım geliştirme, kurumsal çözümler ve özelleştirilmiş sağlık teknolojileri. ISO 27001 & SPICE sertifikalı.",
@@ -19,8 +27,18 @@
     },
     "stats": {
       "products": "Ürün",
+      "productsValue": "2+",
       "certified": "Sertifikalı",
-      "support": "Destek"
+      "certifiedValue": "ISO",
+      "spice": "Sertifikalı",
+      "spiceValue": "SPICE",
+      "support": "Destek",
+      "supportValue": "7/24"
+    },
+    "badges": {
+      "iso": "ISO 27001",
+      "spice": "SPICE",
+      "enterprise": "Kurumsal Seviye"
     },
     "capabilities": {
       "badge": "Ne Yapıyoruz",
@@ -45,9 +63,31 @@
     },
     "products": {
       "badge": "Ürünlerimiz",
-      "title": "Kanıtlanmış Çözümler",
+      "title": "Öne Çıkan Çözümler",
       "subtitle": "Uzmanlık ve sertifikalı kalite ile üretilmiş ürünler",
-      "learnMore": "Daha fazla bilgi"
+      "learnMore": "Daha fazla bilgi",
+      "zenpacs": {
+        "badge": "Sağlık",
+        "title": "ZenPACS",
+        "subtitle": "Kapsamlı Tıbbi Görüntüleme Platformu",
+        "description": "Kapsamlı DICOM/HL7 entegrasyonu, teleradyoloji iş akışı ve çok kiracılı hastane yönetimi ile kurumsal tıbbi görüntüleme platformu.",
+        "tags": {
+          "dicom": "DICOM",
+          "hl7": "HL7",
+          "teleradiology": "Teleradyoloji"
+        }
+      },
+      "yerimitut": {
+        "badge": "Rezervasyon Platformu",
+        "title": "Yerimi Tut",
+        "subtitle": "Keşif Odaklı Rezervasyon Platformu",
+        "description": "Kapınıza yeni müşteriler getiren akıllı rezervasyon sistemi. Genel zamanlama uygulamalarından farklı olarak, Yerimi Tut bir vitrin + keşif platformudur.",
+        "tags": {
+          "discovery": "Keşif",
+          "sms": "SMS Hatırlatıcı",
+          "analytics": "Analitik"
+        }
+      }
     },
     "cta": {
       "title": "Birlikte harika şeyler inşa edelim",
@@ -71,6 +111,7 @@
     }
   },
   "products": {
+    "pageTitle": "Ürünler",
     "title": "Ürünlerimiz",
     "subtitle": "Uzmanlık ve sertifikalı kalite ile üretilmiş çözümler",
     "cta": {
@@ -83,17 +124,30 @@
       "title": "ZenPACS",
       "subtitle": "Kapsamlı Tıbbi Görüntüleme Platformu",
       "description": "Kapsamlı DICOM/HL7 entegrasyonu, teleradyoloji iş akışı ve çok kiracılı hastane yönetimi ile kurumsal tıbbi görüntüleme platformu.",
-      "learnMore": "Daha fazla bilgi"
+      "learnMore": "Daha fazla bilgi",
+      "tags": {
+        "dicom": "DICOM",
+        "hl7": "HL7",
+        "teleradiology": "Teleradyoloji",
+        "multitenant": "Çok Kiracılı"
+      }
     },
     "yerimitut": {
       "badge": "Rezervasyon Platformu",
       "title": "Yerimi Tut",
       "subtitle": "Keşif Odaklı Rezervasyon Platformu",
       "description": "Kapınıza yeni müşteriler getiren akıllı rezervasyon sistemi. Genel zamanlama uygulamalarından farklı olarak, Yerimi Tut bir vitrin + keşif platformudur.",
-      "learnMore": "Daha fazla bilgi"
+      "learnMore": "Daha fazla bilgi",
+      "tags": {
+        "discovery": "Keşif",
+        "sms": "SMS Hatırlatıcı",
+        "analytics": "Analitik",
+        "mobileApps": "Mobil Uygulamalar"
+      }
     }
   },
   "about": {
+    "pageTitle": "Hakkımızda",
     "title": "Minasoft Technology Hakkında",
     "subtitle": "Minasoft Technology, yüksek kaliteli ve yenilikçi çözümler sunmaya kararlı bir yazılım geliştirme şirketidir.",
     "mission": {
@@ -123,6 +177,7 @@
     }
   },
   "contact": {
+    "pageTitle": "İletişim",
     "title": "İletişim",
     "subtitle": "Aklınızda bir proje mi var? Sizden haber almak isteriz.",
     "getInTouch": "İletişime Geçin",
@@ -141,20 +196,27 @@
       "subjectPlaceholder": "Size nasıl yardımcı olabiliriz?",
       "message": "Mesaj",
       "messagePlaceholder": "Projeniz hakkında bilgi verin...",
-      "submit": "Mesaj Gönder"
+      "submit": "Mesaj Gönder",
+      "success": "Teşekkürler! Mesajınız gönderildi."
     }
   },
   "zenpacs": {
+    "pageTitle": "ZenPACS - Tıbbi Görüntüleme Platformu",
+    "title": "ZenPACS",
     "subtitle": "Kapsamlı Tıbbi Görüntüleme Platformu",
     "description": "Radyoloji departmanınızı dönüştürmek için yapay zeka destekli görüntü analizi, DICOM/PACS entegrasyonu ve güvenli bulut altyapısı.",
     "requestDemo": "Demo Talep Et",
-    "contactSales": "Satış ile İletişim",
+    "visitWebsite": "www.zenpacs.com.tr",
     "getQuote": "Teklif Al",
     "stats": {
       "hospitals": "Aktif Hastane",
+      "hospitalsValue": "50+",
       "reports": "Aylık Rapor",
+      "reportsValue": "100B+",
       "users": "Kullanıcı",
-      "uptime": "Çalışma Süresi"
+      "usersValue": "200+",
+      "uptime": "Çalışma Süresi",
+      "uptimeValue": "%99.9"
     },
     "features": {
       "title": "Temel Özellikler",
@@ -172,6 +234,70 @@
         "description": "Hastane bilgi sistemleri ile sorunsuz entegrasyon. Otomatik istek alma ve rapor teslimi."
       }
     },
+    "imaging": {
+      "category": "Görüntüleme ve Arşivleme",
+      "storage": {
+        "title": "DICOM Depolama",
+        "description": "Sınırsız DICOM görüntü depolama ve hızlı erişim"
+      },
+      "viewer": {
+        "title": "Masaüstü Görüntüleyici",
+        "description": "İstek-anamnez gösterimi ve ses kaydı ile tam entegre DICOM görüntüleyici"
+      },
+      "minio": {
+        "title": "MinIO Nesne Depolama",
+        "description": "S3 uyumlu, ölçeklenebilir görüntü depolama altyapısı"
+      },
+      "grouping": {
+        "title": "Hasta Bazlı Gruplama",
+        "description": "Çalışmaların hasta bazlı gruplanması ve birleştirilmesi"
+      }
+    },
+    "reporting": {
+      "category": "Raporlama ve İş Akışı",
+      "voice": {
+        "title": "Ses Kaydı",
+        "description": "Radyoloji raporları için entegre ses kaydı ve transkripsiyon"
+      },
+      "templates": {
+        "title": "Şablon Yönetimi",
+        "description": "Özelleştirilebilir rapor şablonları ve otomatik doldurma"
+      },
+      "workflow": {
+        "title": "Akıllı İş Akışı",
+        "description": "Önceliklendirme, otomatik atama ve durum takibi"
+      }
+    },
+    "management": {
+      "category": "Yönetim ve Analitik",
+      "schedule": {
+        "title": "Çizelge Yönetimi",
+        "description": "Radyolog ve raporcu vardiya planlaması ve bildirimler"
+      },
+      "financial": {
+        "title": "Finansal Yönetim",
+        "description": "Ücret hesaplama, faturalama ve ödeme takibi"
+      },
+      "analytics": {
+        "title": "Gelişmiş Analitik",
+        "description": "Performans metrikleri, istatistikler ve raporlar"
+      }
+    },
+    "security": {
+      "category": "Güvenlik ve Uyumluluk",
+      "encryption": {
+        "title": "Uçtan Uca Şifreleme",
+        "description": "TLS/SSL ile güvenli veri iletimi"
+      },
+      "authorization": {
+        "title": "Rol Tabanlı Yetkilendirme",
+        "description": "Detaylı kullanıcı ve izin yönetimi"
+      },
+      "compliance": {
+        "title": "KVKK/HIPAA Uyumlu",
+        "description": "Uluslararası veri güvenliği standartlarına uyumluluk"
+      }
+    },
     "complete": {
       "badge": "Kapsamlı Çözüm",
       "title": "Tam Özellik Seti",
@@ -179,18 +305,29 @@
     },
     "technology": {
       "badge": "Teknoloji",
-      "title": "Modern Teknoloji Yığını"
+      "title": "Modern Teknoloji Yığını ile İnşa Edildi",
+      "go": "Go",
+      "flutter": "Flutter",
+      "vue": "Vue.js",
+      "postgresql": "PostgreSQL",
+      "couchdb": "CouchDB",
+      "docker": "Docker",
+      "kubernetes": "Kubernetes"
     },
     "cta": {
       "title": "Radyoloji İş Akışlarınızı Dönüştürmeye Hazır mısınız?",
-      "subtitle": "ZenPACS ile verimliliği artırın ve hasta bakım kalitesini yükseltin"
+      "subtitle": "ZenPACS ile verimliliği artırın ve hasta bakım kalitesini yükseltin",
+      "requestDemo": "Demo Talep Et",
+      "getQuote": "Teklif Al"
     }
   },
   "yerimitut": {
+    "pageTitle": "Yerimi Tut - Keşif Odaklı Rezervasyon Platformu",
+    "title": "Yerimi Tut",
     "subtitle": "Keşif Odaklı Rezervasyon Platformu",
     "description": "Kapınıza yeni müşteriler getiren akıllı rezervasyon sistemi. İşletmelerin büyümesine yardımcı olan bir vitrin + keşif platformu.",
     "startTrial": "Ücretsiz Deneyin",
-    "learnMore": "Daha Fazla Bilgi",
+    "visitWebsite": "www.yerimitut.com.tr",
     "contactSales": "Satış ile İletişim",
     "features": {
       "title": "Neden Yerimi Tut?",
@@ -211,11 +348,87 @@
     "industries": {
       "badge": "Sektörler",
       "title": "Hizmet İşletmeleri İçin Mükemmel",
-      "subtitle": "Yerimi Tut, randevu tabanlı her işletme için harika çalışır"
+      "subtitle": "Yerimi Tut, randevu tabanlı her işletme için harika çalışır",
+      "hairSalons": "Kuaförler",
+      "barberShops": "Berber Dükkanları",
+      "beautyCenters": "Güzellik Merkezleri",
+      "spas": "Spa ve Sağlıklı Yaşam",
+      "clinics": "Klinikler",
+      "fitness": "Fitness Stüdyoları",
+      "petGroomers": "Evcil Hayvan Bakımcıları",
+      "autoServices": "Oto Servisleri"
+    },
+    "business": {
+      "category": "İşletmeler İçin",
+      "profile": {
+        "title": "İşletme Profili",
+        "description": "Yeni müşteriler çekmek için hizmetlerinizi, fotoğraflarınızı ve değerlendirmelerinizi sergileyin"
+      },
+      "calendar": {
+        "title": "Randevu Yönetimi",
+        "description": "Sürükle-bırak zamanlama ile kullanımı kolay takvim"
+      },
+      "database": {
+        "title": "Müşteri Veritabanı",
+        "description": "Müşteri tercihlerini ve rezervasyon geçmişini takip edin"
+      },
+      "analytics": {
+        "title": "Analitik Panosu",
+        "description": "Rezervasyonlar, gelir ve müşteri davranışı hakkında içgörüler"
+      }
+    },
+    "customer": {
+      "category": "Müşteriler İçin",
+      "discover": {
+        "title": "Hizmetleri Keşfet",
+        "description": "Bölgenizdeki yerel işletmeleri bulun ve keşfedin"
+      },
+      "booking247": {
+        "title": "7/24 Rezervasyon",
+        "description": "Her yerden, her cihazdan, istediğiniz zaman randevu alın"
+      },
+      "reminders": {
+        "title": "Akıllı Hatırlatmalar",
+        "description": "Otomatik bildirimlerle hiçbir randevuyu kaçırmayın"
+      },
+      "reviews": {
+        "title": "Değerlendirmeler ve Puanlar",
+        "description": "Deneyiminizi paylaşın ve başkalarının harika hizmetler bulmasına yardımcı olun"
+      }
+    },
+    "platform": {
+      "category": "Platform Özellikleri",
+      "mobile": {
+        "title": "Mobil Uygulamalar",
+        "description": "Hareket halinde yönetim için native iOS ve Android uygulamaları"
+      },
+      "language": {
+        "title": "Çok Dilli",
+        "description": "Türkçe ve İngilizce dil desteği"
+      },
+      "payment": {
+        "title": "Ödeme Entegrasyonu",
+        "description": "Online ödeme ve depozit kabul edin"
+      },
+      "security": {
+        "title": "Güvenli ve Güvenilir",
+        "description": "Kurumsal düzeyde güvenlik ve %99.9 çalışma süresi"
+      }
+    },
+    "allFeatures": {
+      "badge": "Özellikler",
+      "title": "İhtiyacınız Olan Her Şey",
+      "subtitle": "İşletmeler ve müşteriler için kapsamlı araçlar"
     },
     "cta": {
       "title": "İşletmenizi Büyütmeye Hazır mısınız?",
-      "subtitle": "Yeni müşteriler çekmek için Yerimi Tut kullanan binlerce işletmeye katılın"
+      "subtitle": "Yeni müşteriler çekmek için Yerimi Tut kullanan binlerce işletmeye katılın",
+      "startTrial": "Ücretsiz Deneyin",
+      "contactSales": "Satış ile İletişim"
     }
+  },
+  "layout": {
+    "companyName": "Minasoft Technology",
+    "metaDescription": "ISO 27001 & SPICE sertifikalı yazılım şirketi"
   }
 }

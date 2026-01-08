@@ -4,7 +4,7 @@ FROM node:20-alpine AS builder
 WORKDIR /app
 
 # Install pnpm
-RUN npm install -g pnpm
+RUN corepack enable && corepack prepare pnpm@latest --activate
 
 # Copy package files
 COPY package.json pnpm-lock.yaml ./
@@ -15,19 +15,24 @@ RUN pnpm install --frozen-lockfile
 # Copy source files
 COPY . .
 
-# Build static site
+# Build the Nuxt application (outputs to .output/)
 RUN pnpm run build
 
-# Production stage - Use nginx to serve static files
-FROM nginx:alpine AS runner
+# Production stage - Node.js server for SSR
+FROM node:20-alpine AS runner
 
-# Copy built static files
-COPY --from=builder /app/dist /usr/share/nginx/html
+WORKDIR /app
 
-# Copy custom nginx config
-COPY nginx.conf /etc/nginx/conf.d/default.conf
+# Set to production environment
+ENV NODE_ENV=production
+ENV NITRO_PORT=3000
+ENV NITRO_HOST=0.0.0.0
+
+# Copy the built output from builder stage
+COPY --from=builder /app/.output ./.output
 
 # Expose port
-EXPOSE 80
+EXPOSE 3000
 
-CMD ["nginx", "-g", "daemon off;"]
+# Start the Nuxt server
+CMD ["node", ".output/server/index.mjs"]

@@ -1,69 +1,71 @@
 <script setup lang="ts">
+const { t } = useI18n()
+
 useHead({
-  title: 'Yerimi Tut - Discovery-First Booking Platform'
+  title: () => t('yerimitut.pageTitle')
 })
 
-const mainFeatures = [
+const mainFeatures = computed(() => [
   {
     icon: 'i-lucide-search',
-    title: 'Discovery Platform',
-    description: 'Unlike generic scheduling apps, Yerimi Tut is a showroom + discovery platform that brings new customers to your door.'
+    title: t('yerimitut.features.discovery.title'),
+    description: t('yerimitut.features.discovery.description')
   },
   {
     icon: 'i-lucide-calendar-check',
-    title: 'Smart Booking',
-    description: 'Intelligent appointment scheduling with real-time availability, automatic conflict detection and easy rescheduling.'
+    title: t('yerimitut.features.booking.title'),
+    description: t('yerimitut.features.booking.description')
   },
   {
     icon: 'i-lucide-message-square',
-    title: 'SMS Reminders',
-    description: 'Automated SMS reminders reduce no-shows and keep your customers informed about their appointments.'
+    title: t('yerimitut.features.sms.title'),
+    description: t('yerimitut.features.sms.description')
   }
-]
+])
 
-const features = [
+const features = computed(() => [
   {
-    category: 'For Businesses',
+    category: t('yerimitut.business.category'),
     icon: 'i-lucide-building',
     items: [
-      { icon: 'i-lucide-storefront', title: 'Business Profile', description: 'Showcase your services, photos, and reviews to attract new customers' },
-      { icon: 'i-lucide-calendar', title: 'Appointment Management', description: 'Easy-to-use calendar with drag-and-drop scheduling' },
-      { icon: 'i-lucide-users', title: 'Customer Database', description: 'Keep track of customer preferences and booking history' },
-      { icon: 'i-lucide-chart-bar', title: 'Analytics Dashboard', description: 'Insights on bookings, revenue, and customer behavior' }
+      { icon: 'i-lucide-storefront', title: t('yerimitut.business.profile.title'), description: t('yerimitut.business.profile.description') },
+      { icon: 'i-lucide-calendar', title: t('yerimitut.business.calendar.title'), description: t('yerimitut.business.calendar.description') },
+      { icon: 'i-lucide-users', title: t('yerimitut.business.database.title'), description: t('yerimitut.business.database.description') },
+      { icon: 'i-lucide-chart-bar', title: t('yerimitut.business.analytics.title'), description: t('yerimitut.business.analytics.description') }
     ]
   },
   {
-    category: 'For Customers',
+    category: t('yerimitut.customer.category'),
     icon: 'i-lucide-user',
     items: [
-      { icon: 'i-lucide-compass', title: 'Discover Services', description: 'Find and explore local businesses in your area' },
-      { icon: 'i-lucide-clock', title: '24/7 Booking', description: 'Book appointments anytime, anywhere from any device' },
-      { icon: 'i-lucide-bell', title: 'Smart Reminders', description: 'Never miss an appointment with automated notifications' },
-      { icon: 'i-lucide-star', title: 'Reviews & Ratings', description: 'Share your experience and help others find great services' }
+      { icon: 'i-lucide-compass', title: t('yerimitut.customer.discover.title'), description: t('yerimitut.customer.discover.description') },
+      { icon: 'i-lucide-clock', title: t('yerimitut.customer.booking247.title'), description: t('yerimitut.customer.booking247.description') },
+      { icon: 'i-lucide-bell', title: t('yerimitut.customer.reminders.title'), description: t('yerimitut.customer.reminders.description') },
+      { icon: 'i-lucide-star', title: t('yerimitut.customer.reviews.title'), description: t('yerimitut.customer.reviews.description') }
     ]
   },
   {
-    category: 'Platform Features',
+    category: t('yerimitut.platform.category'),
     icon: 'i-lucide-settings',
     items: [
-      { icon: 'i-lucide-smartphone', title: 'Mobile Apps', description: 'Native iOS and Android apps for on-the-go management' },
-      { icon: 'i-lucide-globe', title: 'Multi-Language', description: 'Support for Turkish and English languages' },
-      { icon: 'i-lucide-credit-card', title: 'Payment Integration', description: 'Accept online payments and deposits' },
-      { icon: 'i-lucide-shield', title: 'Secure & Reliable', description: 'Enterprise-grade security and 99.9% uptime' }
+      { icon: 'i-lucide-smartphone', title: t('yerimitut.platform.mobile.title'), description: t('yerimitut.platform.mobile.description') },
+      { icon: 'i-lucide-globe', title: t('yerimitut.platform.language.title'), description: t('yerimitut.platform.language.description') },
+      { icon: 'i-lucide-credit-card', title: t('yerimitut.platform.payment.title'), description: t('yerimitut.platform.payment.description') },
+      { icon: 'i-lucide-shield', title: t('yerimitut.platform.security.title'), description: t('yerimitut.platform.security.description') }
     ]
   }
-]
+])
 
-const industries = [
-  { name: 'Hair Salons', icon: 'i-lucide-scissors' },
-  { name: 'Barber Shops', icon: 'i-lucide-user' },
-  { name: 'Beauty Centers', icon: 'i-lucide-sparkles' },
-  { name: 'Spas & Wellness', icon: 'i-lucide-flower-2' },
-  { name: 'Clinics', icon: 'i-lucide-stethoscope' },
-  { name: 'Fitness Studios', icon: 'i-lucide-dumbbell' },
-  { name: 'Pet Groomers', icon: 'i-lucide-dog' },
-  { name: 'Auto Services', icon: 'i-lucide-car' }
-]
+const industries = computed(() => [
+  { name: t('yerimitut.industries.hairSalons'), icon: 'i-lucide-scissors' },
+  { name: t('yerimitut.industries.barberShops'), icon: 'i-lucide-user' },
+  { name: t('yerimitut.industries.beautyCenters'), icon: 'i-lucide-sparkles' },
+  { name: t('yerimitut.industries.spas'), icon: 'i-lucide-flower-2' },
+  { name: t('yerimitut.industries.clinics'), icon: 'i-lucide-stethoscope' },
+  { name: t('yerimitut.industries.fitness'), icon: 'i-lucide-dumbbell' },
+  { name: t('yerimitut.industries.petGroomers'), icon: 'i-lucide-dog' },
+  { name: t('yerimitut.industries.autoServices'), icon: 'i-lucide-car' }
+])
 </script>
 
 <template>
@@ -76,19 +78,19 @@ const industries = [
             <img src="/yerimitut-logo.png" alt="Yerimi Tut" class="h-20 w-auto rounded-2xl" />
           </div>
           <h1 class="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl mb-4">
-            Yerimi Tut
+            {{ t('yerimitut.title') }}
           </h1>
-          <p class="text-xl text-amber-600 font-medium mb-4">Discovery-First Booking Platform</p>
+          <p class="text-xl text-amber-600 font-medium mb-4">{{ t('yerimitut.subtitle') }}</p>
           <p class="text-lg text-gray-600 mb-8">
-            Smart booking system that brings new customers to your door. A showroom + discovery platform that helps businesses grow.
+            {{ t('yerimitut.description') }}
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <UButton to="/contact" size="xl" class="bg-amber-500 hover:bg-amber-600 text-white">
-              Start Free Trial
+              {{ t('yerimitut.startTrial') }}
             </UButton>
             <UButton href="https://www.yerimitut.com.tr" target="_blank" size="xl" variant="outline" class="border-amber-500 text-amber-600 hover:bg-amber-50">
               <UIcon name="i-lucide-external-link" class="mr-2" />
-              www.yerimitut.com.tr
+              {{ t('yerimitut.visitWebsite') }}
             </UButton>
           </div>
         </div>
@@ -99,8 +101,8 @@ const industries = [
     <section class="section-padding bg-amber-500">
       <UContainer>
         <div class="text-center mb-12">
-          <h2 class="text-3xl font-bold text-white mb-4">Why Yerimi Tut?</h2>
-          <p class="text-lg text-amber-100">More than just a booking tool - it's a growth platform for your business</p>
+          <h2 class="text-3xl font-bold text-white mb-4">{{ t('yerimitut.features.title') }}</h2>
+          <p class="text-lg text-amber-100">{{ t('yerimitut.features.subtitle') }}</p>
         </div>
 
         <div class="grid md:grid-cols-3 gap-8">
@@ -121,9 +123,9 @@ const industries = [
     <section class="section-padding bg-white">
       <UContainer>
         <div class="text-center mb-12">
-          <UBadge color="warning" variant="subtle" class="mb-4">Industries</UBadge>
-          <h2 class="text-3xl font-bold text-gray-900">Perfect for Service Businesses</h2>
-          <p class="mt-4 text-lg text-gray-600">Yerimi Tut works great for any appointment-based business</p>
+          <UBadge color="warning" variant="subtle" class="mb-4">{{ t('yerimitut.industries.badge') }}</UBadge>
+          <h2 class="text-3xl font-bold text-gray-900">{{ t('yerimitut.industries.title') }}</h2>
+          <p class="mt-4 text-lg text-gray-600">{{ t('yerimitut.industries.subtitle') }}</p>
         </div>
 
         <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
@@ -139,9 +141,9 @@ const industries = [
     <section class="section-padding bg-gray-50">
       <UContainer>
         <div class="text-center mb-12">
-          <UBadge color="warning" variant="subtle" class="mb-4">Features</UBadge>
-          <h2 class="text-3xl font-bold text-gray-900">Everything You Need</h2>
-          <p class="mt-4 text-lg text-gray-600">Comprehensive tools for businesses and customers</p>
+          <UBadge color="warning" variant="subtle" class="mb-4">{{ t('yerimitut.allFeatures.badge') }}</UBadge>
+          <h2 class="text-3xl font-bold text-gray-900">{{ t('yerimitut.allFeatures.title') }}</h2>
+          <p class="mt-4 text-lg text-gray-600">{{ t('yerimitut.allFeatures.subtitle') }}</p>
         </div>
 
         <div class="space-y-12">
@@ -166,14 +168,14 @@ const industries = [
     <section class="section-padding bg-amber-500">
       <UContainer>
         <div class="text-center max-w-2xl mx-auto">
-          <h2 class="text-3xl font-bold text-white mb-4">Ready to Grow Your Business?</h2>
-          <p class="text-lg text-amber-100 mb-8">Join thousands of businesses using Yerimi Tut to attract new customers</p>
+          <h2 class="text-3xl font-bold text-white mb-4">{{ t('yerimitut.cta.title') }}</h2>
+          <p class="text-lg text-amber-100 mb-8">{{ t('yerimitut.cta.subtitle') }}</p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <UButton to="/contact" size="xl" class="bg-white hover:bg-gray-100 text-amber-600">
-              Start Free Trial
+              {{ t('yerimitut.cta.startTrial') }}
             </UButton>
             <UButton to="/contact" size="xl" variant="outline" class="border-white text-white hover:bg-amber-600">
-              Contact Sales
+              {{ t('yerimitut.cta.contactSales') }}
             </UButton>
           </div>
         </div>

@@ -1,72 +1,84 @@
 <script setup lang="ts">
+const { t } = useI18n()
+
 useHead({
-  title: 'ZenPACS - Medical Imaging Platform'
+  title: () => t('zenpacs.pageTitle')
 })
 
-const mainFeatures = [
+const mainFeatures = computed(() => [
   {
     icon: 'i-lucide-brain',
-    title: 'AI-Powered Analysis',
-    description: 'Advanced deep learning models for automatic stroke detection, hemorrhage analysis and ASPECT scoring in CT and MRI images.'
+    title: t('zenpacs.features.ai.title'),
+    description: t('zenpacs.features.ai.description')
   },
   {
     icon: 'i-lucide-server',
-    title: 'PACS Integration',
-    description: 'CloudNativePG supported, high-performance and scalable DICOM archiving and communication system.'
+    title: t('zenpacs.features.pacs.title'),
+    description: t('zenpacs.features.pacs.description')
   },
   {
     icon: 'i-lucide-network',
-    title: 'HL7/FHIR Integration',
-    description: 'Seamless integration with hospital information systems. Automatic order reception and report delivery.'
+    title: t('zenpacs.features.hl7.title'),
+    description: t('zenpacs.features.hl7.description')
   }
-]
+])
 
-const features = [
+const features = computed(() => [
   {
-    category: 'Imaging & Archiving',
+    category: t('zenpacs.imaging.category'),
     icon: 'i-lucide-image',
     items: [
-      { icon: 'i-lucide-database', title: 'DICOM Storage', description: 'Unlimited DICOM image storage and fast access' },
-      { icon: 'i-lucide-monitor', title: 'Desktop Viewer', description: 'Fully integrated DICOM viewer with order-anamnesis display and audio recording' },
-      { icon: 'i-lucide-hard-drive', title: 'MinIO Object Storage', description: 'S3 compatible, scalable image storage infrastructure' },
-      { icon: 'i-lucide-layers', title: 'Patient-Based Grouping', description: 'Patient-based grouping and consolidation of studies' }
+      { icon: 'i-lucide-database', title: t('zenpacs.imaging.storage.title'), description: t('zenpacs.imaging.storage.description') },
+      { icon: 'i-lucide-monitor', title: t('zenpacs.imaging.viewer.title'), description: t('zenpacs.imaging.viewer.description') },
+      { icon: 'i-lucide-hard-drive', title: t('zenpacs.imaging.minio.title'), description: t('zenpacs.imaging.minio.description') },
+      { icon: 'i-lucide-layers', title: t('zenpacs.imaging.grouping.title'), description: t('zenpacs.imaging.grouping.description') }
     ]
   },
   {
-    category: 'Reporting & Workflow',
+    category: t('zenpacs.reporting.category'),
     icon: 'i-lucide-file-text',
     items: [
-      { icon: 'i-lucide-mic', title: 'Voice Recording', description: 'Integrated voice recording and transcription for radiology reports' },
-      { icon: 'i-lucide-file-check', title: 'Template Management', description: 'Customizable report templates and auto-fill' },
-      { icon: 'i-lucide-workflow', title: 'Smart Workflow', description: 'Prioritization, automatic assignment and status tracking' }
+      { icon: 'i-lucide-mic', title: t('zenpacs.reporting.voice.title'), description: t('zenpacs.reporting.voice.description') },
+      { icon: 'i-lucide-file-check', title: t('zenpacs.reporting.templates.title'), description: t('zenpacs.reporting.templates.description') },
+      { icon: 'i-lucide-workflow', title: t('zenpacs.reporting.workflow.title'), description: t('zenpacs.reporting.workflow.description') }
     ]
   },
   {
-    category: 'Management & Analytics',
+    category: t('zenpacs.management.category'),
     icon: 'i-lucide-chart-bar',
     items: [
-      { icon: 'i-lucide-calendar-check', title: 'Schedule Management', description: 'Radiologist and reporter shift planning and notifications' },
-      { icon: 'i-lucide-calculator', title: 'Financial Management', description: 'Fee calculation, billing and payment tracking' },
-      { icon: 'i-lucide-chart-line', title: 'Advanced Analytics', description: 'Performance metrics, statistics and reports' }
+      { icon: 'i-lucide-calendar-check', title: t('zenpacs.management.schedule.title'), description: t('zenpacs.management.schedule.description') },
+      { icon: 'i-lucide-calculator', title: t('zenpacs.management.financial.title'), description: t('zenpacs.management.financial.description') },
+      { icon: 'i-lucide-chart-line', title: t('zenpacs.management.analytics.title'), description: t('zenpacs.management.analytics.description') }
     ]
   },
   {
-    category: 'Security & Compliance',
+    category: t('zenpacs.security.category'),
     icon: 'i-lucide-shield',
     items: [
-      { icon: 'i-lucide-lock', title: 'End-to-End Encryption', description: 'Secure data transmission with TLS/SSL' },
-      { icon: 'i-lucide-user-check', title: 'Role-Based Authorization', description: 'Detailed user and permission management' },
-      { icon: 'i-lucide-file-lock', title: 'KVKK/HIPAA Compliant', description: 'Compliance with international data security standards' }
+      { icon: 'i-lucide-lock', title: t('zenpacs.security.encryption.title'), description: t('zenpacs.security.encryption.description') },
+      { icon: 'i-lucide-user-check', title: t('zenpacs.security.authorization.title'), description: t('zenpacs.security.authorization.description') },
+      { icon: 'i-lucide-file-lock', title: t('zenpacs.security.compliance.title'), description: t('zenpacs.security.compliance.description') }
     ]
   }
-]
+])
 
-const stats = [
-  { label: 'Active Hospitals', value: '50+', icon: 'i-lucide-building-2' },
-  { label: 'Monthly Reports', value: '100K+', icon: 'i-lucide-file-text' },
-  { label: 'Users', value: '200+', icon: 'i-lucide-user-check' },
-  { label: 'Uptime', value: '99.9%', icon: 'i-lucide-activity' }
-]
+const stats = computed(() => [
+  { label: t('zenpacs.stats.hospitals'), value: t('zenpacs.stats.hospitalsValue'), icon: 'i-lucide-building-2' },
+  { label: t('zenpacs.stats.reports'), value: t('zenpacs.stats.reportsValue'), icon: 'i-lucide-file-text' },
+  { label: t('zenpacs.stats.users'), value: t('zenpacs.stats.usersValue'), icon: 'i-lucide-user-check' },
+  { label: t('zenpacs.stats.uptime'), value: t('zenpacs.stats.uptimeValue'), icon: 'i-lucide-activity' }
+])
+
+const technologies = computed(() => [
+  { icon: 'i-simple-icons-go', name: t('zenpacs.technology.go') },
+  { icon: 'i-simple-icons-flutter', name: t('zenpacs.technology.flutter') },
+  { icon: 'i-simple-icons-vuedotjs', name: t('zenpacs.technology.vue') },
+  { icon: 'i-simple-icons-postgresql', name: t('zenpacs.technology.postgresql') },
+  { icon: 'i-simple-icons-couchbase', name: t('zenpacs.technology.couchdb') },
+  { icon: 'i-simple-icons-docker', name: t('zenpacs.technology.docker') },
+  { icon: 'i-simple-icons-kubernetes', name: t('zenpacs.technology.kubernetes') }
+])
 </script>
 
 <template>
@@ -79,19 +91,19 @@ const stats = [
             <img src="/zenpacs.svg" alt="ZenPACS" class="h-20 w-auto" />
           </div>
           <h1 class="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl mb-4">
-            ZenPACS
+            {{ t('zenpacs.title') }}
           </h1>
-          <p class="text-xl text-cyan-600 font-medium mb-4">Complete Medical Imaging Platform</p>
+          <p class="text-xl text-cyan-600 font-medium mb-4">{{ t('zenpacs.subtitle') }}</p>
           <p class="text-lg text-gray-600 mb-8">
-            AI-powered image analysis, DICOM/PACS integration and secure cloud infrastructure to transform your radiology department.
+            {{ t('zenpacs.description') }}
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <UButton to="/contact" size="xl" class="bg-cyan-600 hover:bg-cyan-700 text-white">
-              Request Demo
+              {{ t('zenpacs.requestDemo') }}
             </UButton>
             <UButton href="https://www.zenpacs.com.tr" target="_blank" size="xl" variant="outline" class="border-cyan-600 text-cyan-600 hover:bg-cyan-50">
               <UIcon name="i-lucide-external-link" class="mr-2" />
-              www.zenpacs.com.tr
+              {{ t('zenpacs.visitWebsite') }}
             </UButton>
           </div>
         </div>
@@ -111,8 +123,8 @@ const stats = [
     <section class="section-padding bg-gradient-to-r from-cyan-600 to-teal-600">
       <UContainer>
         <div class="text-center mb-12">
-          <h2 class="text-3xl font-bold text-white mb-4">Key Features</h2>
-          <p class="text-lg text-cyan-100">Modern technologies and innovative approaches to optimize radiology workflows</p>
+          <h2 class="text-3xl font-bold text-white mb-4">{{ t('zenpacs.features.title') }}</h2>
+          <p class="text-lg text-cyan-100">{{ t('zenpacs.features.subtitle') }}</p>
         </div>
 
         <div class="grid md:grid-cols-3 gap-8">
@@ -133,9 +145,9 @@ const stats = [
     <section class="section-padding bg-gray-50">
       <UContainer>
         <div class="text-center mb-12">
-          <UBadge color="cyan" variant="subtle" class="mb-4">Comprehensive Solution</UBadge>
-          <h2 class="text-3xl font-bold text-gray-900">Complete Feature Set</h2>
-          <p class="mt-4 text-lg text-gray-600">Integrated solutions for all your radiology department needs</p>
+          <UBadge color="cyan" variant="subtle" class="mb-4">{{ t('zenpacs.complete.badge') }}</UBadge>
+          <h2 class="text-3xl font-bold text-gray-900">{{ t('zenpacs.complete.title') }}</h2>
+          <p class="mt-4 text-lg text-gray-600">{{ t('zenpacs.complete.subtitle') }}</p>
         </div>
 
         <div class="space-y-12">
@@ -160,51 +172,15 @@ const stats = [
     <section class="section-padding bg-white">
       <UContainer>
         <div class="text-center mb-12">
-          <UBadge color="cyan" variant="subtle" class="mb-4">Technology</UBadge>
-          <h2 class="text-3xl font-bold text-gray-900">Built with Modern Stack</h2>
+          <UBadge color="cyan" variant="subtle" class="mb-4">{{ t('zenpacs.technology.badge') }}</UBadge>
+          <h2 class="text-3xl font-bold text-gray-900">{{ t('zenpacs.technology.title') }}</h2>
         </div>
         <div class="flex flex-wrap justify-center gap-8">
-          <div class="text-center">
+          <div v-for="tech in technologies" :key="tech.name" class="text-center">
             <div class="w-16 h-16 bg-cyan-50 rounded-xl flex items-center justify-center mb-2">
-              <UIcon name="i-simple-icons-go" class="text-2xl text-cyan-700" />
+              <UIcon :name="tech.icon" class="text-2xl text-cyan-700" />
             </div>
-            <span class="text-sm text-gray-600">Go</span>
-          </div>
-          <div class="text-center">
-            <div class="w-16 h-16 bg-cyan-50 rounded-xl flex items-center justify-center mb-2">
-              <UIcon name="i-simple-icons-flutter" class="text-2xl text-cyan-700" />
-            </div>
-            <span class="text-sm text-gray-600">Flutter</span>
-          </div>
-          <div class="text-center">
-            <div class="w-16 h-16 bg-cyan-50 rounded-xl flex items-center justify-center mb-2">
-              <UIcon name="i-simple-icons-vuedotjs" class="text-2xl text-cyan-700" />
-            </div>
-            <span class="text-sm text-gray-600">Vue.js</span>
-          </div>
-          <div class="text-center">
-            <div class="w-16 h-16 bg-cyan-50 rounded-xl flex items-center justify-center mb-2">
-              <UIcon name="i-simple-icons-postgresql" class="text-2xl text-cyan-700" />
-            </div>
-            <span class="text-sm text-gray-600">PostgreSQL</span>
-          </div>
-          <div class="text-center">
-            <div class="w-16 h-16 bg-cyan-50 rounded-xl flex items-center justify-center mb-2">
-              <UIcon name="i-simple-icons-couchbase" class="text-2xl text-cyan-700" />
-            </div>
-            <span class="text-sm text-gray-600">CouchDB</span>
-          </div>
-          <div class="text-center">
-            <div class="w-16 h-16 bg-cyan-50 rounded-xl flex items-center justify-center mb-2">
-              <UIcon name="i-simple-icons-docker" class="text-2xl text-cyan-700" />
-            </div>
-            <span class="text-sm text-gray-600">Docker</span>
-          </div>
-          <div class="text-center">
-            <div class="w-16 h-16 bg-cyan-50 rounded-xl flex items-center justify-center mb-2">
-              <UIcon name="i-simple-icons-kubernetes" class="text-2xl text-cyan-700" />
-            </div>
-            <span class="text-sm text-gray-600">Kubernetes</span>
+            <span class="text-sm text-gray-600">{{ tech.name }}</span>
           </div>
         </div>
       </UContainer>
@@ -214,14 +190,14 @@ const stats = [
     <section class="section-padding bg-gradient-to-r from-cyan-600 to-teal-600">
       <UContainer>
         <div class="text-center max-w-2xl mx-auto">
-          <h2 class="text-3xl font-bold text-white mb-4">Ready to Transform Your Radiology Workflows?</h2>
-          <p class="text-lg text-cyan-100 mb-8">Increase efficiency and elevate patient care quality with ZenPACS</p>
+          <h2 class="text-3xl font-bold text-white mb-4">{{ t('zenpacs.cta.title') }}</h2>
+          <p class="text-lg text-cyan-100 mb-8">{{ t('zenpacs.cta.subtitle') }}</p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <UButton to="/contact" size="xl" class="bg-white hover:bg-gray-100 text-cyan-600">
-              Request Demo
+              {{ t('zenpacs.cta.requestDemo') }}
             </UButton>
             <UButton to="/contact" size="xl" variant="outline" class="border-white text-white hover:bg-cyan-700">
-              Get Quote
+              {{ t('zenpacs.cta.getQuote') }}
             </UButton>
           </div>
         </div>

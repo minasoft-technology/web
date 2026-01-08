@@ -1,37 +1,39 @@
 <script setup lang="ts">
+const { t } = useI18n()
+
 useHead({
-  title: 'Innovative Software Solutions'
+  title: () => t('home.pageTitle')
 })
 
-const capabilities = [
+const capabilities = computed(() => [
   {
     icon: 'i-lucide-code',
-    title: 'Custom Software Development',
-    description: 'Tailored solutions designed to meet your unique business requirements.'
+    title: t('home.capabilities.custom.title'),
+    description: t('home.capabilities.custom.description')
   },
   {
     icon: 'i-lucide-building-2',
-    title: 'Enterprise Solutions',
-    description: 'Scalable, secure systems for large organizations with complex needs.'
+    title: t('home.capabilities.enterprise.title'),
+    description: t('home.capabilities.enterprise.description')
   },
   {
     icon: 'i-lucide-heart-pulse',
-    title: 'Healthcare Technology',
-    description: 'Specialized medical imaging, PACS, DICOM, and HL7 integration solutions.'
+    title: t('home.capabilities.healthcare.title'),
+    description: t('home.capabilities.healthcare.description')
   },
   {
     icon: 'i-lucide-message-square',
-    title: 'Technical Consulting',
-    description: 'Expert guidance on architecture, security, and technology strategy.'
+    title: t('home.capabilities.consulting.title'),
+    description: t('home.capabilities.consulting.description')
   }
-]
+])
 
-const stats = [
-  { label: 'Products', value: '2' },
-  { label: '27001 Certified', value: 'ISO' },
-  { label: 'Certified', value: 'SPICE' },
-  { label: 'Support', value: '24/7' }
-]
+const stats = computed(() => [
+  { label: t('home.stats.products'), value: t('home.stats.productsValue') },
+  { label: t('home.stats.certified'), value: t('home.stats.certifiedValue') },
+  { label: t('home.stats.spice'), value: t('home.stats.spiceValue') },
+  { label: t('home.stats.support'), value: t('home.stats.supportValue') }
+])
 </script>
 
 <template>
@@ -44,17 +46,17 @@ const stats = [
       <UContainer class="relative">
         <div class="mx-auto max-w-3xl text-center">
           <h1 class="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
-            Innovative Software Solutions
+            {{ t('home.hero.title') }}
           </h1>
           <p class="mt-6 text-lg leading-8 text-gray-600">
-            Custom software development, enterprise solutions, and specialized healthcare technology. ISO 27001 & SPICE certified.
+            {{ t('home.hero.subtitle') }}
           </p>
           <div class="mt-10 flex items-center justify-center gap-x-6">
             <UButton to="/products" size="xl" color="primary">
-              Explore Our Solutions
+              {{ t('home.hero.exploreProducts') }}
             </UButton>
             <UButton to="/contact" size="xl" variant="outline">
-              Contact Us
+              {{ t('home.hero.contactUs') }}
             </UButton>
           </div>
 
@@ -62,15 +64,15 @@ const stats = [
           <div class="mt-16 flex flex-wrap items-center justify-center gap-8">
             <UBadge color="primary" variant="subtle" size="lg">
               <UIcon name="i-lucide-shield-check" class="mr-1" />
-              ISO 27001
+              {{ t('home.badges.iso') }}
             </UBadge>
             <UBadge color="success" variant="subtle" size="lg">
               <UIcon name="i-lucide-award" class="mr-1" />
-              SPICE
+              {{ t('home.badges.spice') }}
             </UBadge>
             <UBadge color="primary" variant="subtle" size="lg">
               <UIcon name="i-lucide-building" class="mr-1" />
-              Enterprise Grade
+              {{ t('home.badges.enterprise') }}
             </UBadge>
           </div>
         </div>
@@ -93,12 +95,12 @@ const stats = [
     <section class="section-padding bg-gray-50">
       <UContainer>
         <div class="mx-auto max-w-2xl lg:text-center mb-12">
-          <UBadge color="primary" variant="subtle" class="mb-4">What We Do</UBadge>
+          <UBadge color="primary" variant="subtle" class="mb-4">{{ t('home.capabilities.badge') }}</UBadge>
           <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-            Our Capabilities
+            {{ t('home.capabilities.title') }}
           </h2>
           <p class="mt-4 text-lg text-gray-600">
-            End-to-end software solutions tailored to your needs
+            {{ t('home.capabilities.subtitle') }}
           </p>
         </div>
 
@@ -120,9 +122,9 @@ const stats = [
 
       <UContainer class="relative">
         <div class="mx-auto max-w-2xl lg:text-center mb-12">
-          <UBadge color="primary" variant="subtle" class="mb-4">Our Products</UBadge>
+          <UBadge color="primary" variant="subtle" class="mb-4">{{ t('home.products.badge') }}</UBadge>
           <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-            Featured Solutions
+            {{ t('home.products.title') }}
           </h2>
         </div>
 
@@ -134,18 +136,18 @@ const stats = [
                 <img src="/zenpacs.svg" alt="ZenPACS" class="h-14 w-14 object-contain" />
               </div>
               <div class="flex-1">
-                <UBadge color="primary" variant="subtle" size="sm" class="mb-2">Healthcare</UBadge>
-                <h3 class="text-2xl font-bold text-gray-900">ZenPACS</h3>
-                <p class="text-primary-600 font-medium text-sm">Complete Medical Imaging Platform</p>
+                <UBadge color="primary" variant="subtle" size="sm" class="mb-2">{{ t('home.products.zenpacs.badge') }}</UBadge>
+                <h3 class="text-2xl font-bold text-gray-900">{{ t('home.products.zenpacs.title') }}</h3>
+                <p class="text-primary-600 font-medium text-sm">{{ t('home.products.zenpacs.subtitle') }}</p>
               </div>
             </div>
             <p class="text-gray-600 mt-4 mb-6">
-              Enterprise-grade medical imaging platform with comprehensive DICOM/HL7 integration, teleradiology workflow, and multi-tenant hospital management.
+              {{ t('home.products.zenpacs.description') }}
             </p>
             <div class="flex flex-wrap gap-2">
-              <UBadge variant="subtle" color="gray">DICOM</UBadge>
-              <UBadge variant="subtle" color="gray">HL7</UBadge>
-              <UBadge variant="subtle" color="gray">Teleradiology</UBadge>
+              <UBadge variant="subtle" color="gray">{{ t('home.products.zenpacs.tags.dicom') }}</UBadge>
+              <UBadge variant="subtle" color="gray">{{ t('home.products.zenpacs.tags.hl7') }}</UBadge>
+              <UBadge variant="subtle" color="gray">{{ t('home.products.zenpacs.tags.teleradiology') }}</UBadge>
             </div>
           </UCard>
 
@@ -156,18 +158,18 @@ const stats = [
                 <img src="/yerimitut-logo.png" alt="Yerimi Tut" class="h-14 w-14 object-contain rounded-xl" />
               </div>
               <div class="flex-1">
-                <UBadge color="warning" variant="subtle" size="sm" class="mb-2">Booking Platform</UBadge>
-                <h3 class="text-2xl font-bold text-gray-900">Yerimi Tut</h3>
-                <p class="text-amber-600 font-medium text-sm">Discovery-First Booking Platform</p>
+                <UBadge color="warning" variant="subtle" size="sm" class="mb-2">{{ t('home.products.yerimitut.badge') }}</UBadge>
+                <h3 class="text-2xl font-bold text-gray-900">{{ t('home.products.yerimitut.title') }}</h3>
+                <p class="text-amber-600 font-medium text-sm">{{ t('home.products.yerimitut.subtitle') }}</p>
               </div>
             </div>
             <p class="text-gray-600 mt-4 mb-6">
-              Smart booking system that brings new customers to your door. Unlike generic scheduling apps, Yerimi Tut is a showroom + discovery platform.
+              {{ t('home.products.yerimitut.description') }}
             </p>
             <div class="flex flex-wrap gap-2">
-              <UBadge variant="subtle" color="warning">Discovery</UBadge>
-              <UBadge variant="subtle" color="warning">SMS Reminders</UBadge>
-              <UBadge variant="subtle" color="warning">Analytics</UBadge>
+              <UBadge variant="subtle" color="warning">{{ t('home.products.yerimitut.tags.discovery') }}</UBadge>
+              <UBadge variant="subtle" color="warning">{{ t('home.products.yerimitut.tags.sms') }}</UBadge>
+              <UBadge variant="subtle" color="warning">{{ t('home.products.yerimitut.tags.analytics') }}</UBadge>
             </div>
           </UCard>
         </div>
@@ -179,14 +181,14 @@ const stats = [
       <UContainer>
         <div class="mx-auto max-w-2xl text-center">
           <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-            Let's build something great together
+            {{ t('home.cta.title') }}
           </h2>
           <p class="mt-6 text-lg leading-8 text-primary-100">
-            Ready to discuss your project? Get in touch with us.
+            {{ t('home.cta.subtitle') }}
           </p>
           <div class="mt-10">
             <UButton to="/contact" size="xl" class="bg-white hover:bg-gray-100 text-primary-600">
-              Contact Us
+              {{ t('home.cta.button') }}
             </UButton>
           </div>
         </div>
@@ -197,12 +199,12 @@ const stats = [
     <section class="section-padding bg-white">
       <UContainer>
         <div class="mx-auto max-w-2xl lg:text-center mb-12">
-          <UBadge color="primary" variant="subtle" class="mb-4">Certifications</UBadge>
+          <UBadge color="primary" variant="subtle" class="mb-4">{{ t('home.certifications.badge') }}</UBadge>
           <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-            Certified Excellence
+            {{ t('home.certifications.title') }}
           </h2>
           <p class="mt-4 text-lg text-gray-600">
-            Our commitment to quality and security is backed by international certifications
+            {{ t('home.certifications.subtitle') }}
           </p>
         </div>
 
@@ -211,10 +213,10 @@ const stats = [
             <div class="mx-auto mb-6 w-20 h-20 rounded-full bg-primary-100 flex items-center justify-center">
               <UIcon name="i-lucide-shield-check" class="h-10 w-10 text-primary-600" />
             </div>
-            <h3 class="text-xl font-bold text-gray-900 mb-2">ISO 27001</h3>
-            <p class="text-sm text-primary-600 font-medium mb-2">Information Security</p>
+            <h3 class="text-xl font-bold text-gray-900 mb-2">{{ t('home.certifications.iso.title') }}</h3>
+            <p class="text-sm text-primary-600 font-medium mb-2">{{ t('home.certifications.iso.subtitle') }}</p>
             <p class="text-gray-600 text-sm">
-              Information Security Management System certification ensuring the highest standards of data protection.
+              {{ t('home.certifications.iso.description') }}
             </p>
           </UCard>
 
@@ -222,10 +224,10 @@ const stats = [
             <div class="mx-auto mb-6 w-20 h-20 rounded-full bg-emerald-100 flex items-center justify-center">
               <UIcon name="i-lucide-award" class="h-10 w-10 text-emerald-600" />
             </div>
-            <h3 class="text-xl font-bold text-gray-900 mb-2">SPICE (ISO/IEC 15504)</h3>
-            <p class="text-sm text-emerald-600 font-medium mb-2">Process Excellence</p>
+            <h3 class="text-xl font-bold text-gray-900 mb-2">{{ t('home.certifications.spice.title') }}</h3>
+            <p class="text-sm text-emerald-600 font-medium mb-2">{{ t('home.certifications.spice.subtitle') }}</p>
             <p class="text-gray-600 text-sm">
-              International standard for software process improvement and capability determination.
+              {{ t('home.certifications.spice.description') }}
             </p>
           </UCard>
         </div>
